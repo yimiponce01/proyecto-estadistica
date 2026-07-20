@@ -1,0 +1,7 @@
+id_tipo_produccion,id_tipo,nombre
+1,1,Leche
+2,1,Carne
+3,2,Huevos
+4,2,Carne gallina
+8,2,Venta pollo bebe
+9,1,Alquiler toro

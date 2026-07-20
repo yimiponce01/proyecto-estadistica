@@ -1,0 +1,577 @@
+id_ingreso,id_animal,id_tipo_produccion,monto,fecha,id_tipo_animal,cantidad,unidad_medida,precio_unitario,duracion_meses,observacion
+1,1,1,4200.00,2020-01-25,1,600.00,Litros,7.00,1,Venta leche enero
+2,2,1,3150.00,2020-01-27,1,450.00,Litros,7.00,1,Venta leche semana final
+3,54,3,1080.00,2020-01-28,2,60.00,Jabas,18.00,1,Venta huevos enero
+4,55,3,900.00,2020-01-29,2,50.00,Jabas,18.00,1,Venta huevos mercado
+5,6,9,1200.00,2020-01-18,1,1.00,Servicio,1200.00,1,Alquiler toro enero
+6,1,1,1200.00,2020-02-10,1,220.00,Litros,5.45,1,Venta leche febrero baja produccion
+7,2,1,980.00,2020-02-18,1,180.00,Litros,5.44,1,Venta leche semana final febrero
+8,54,3,420.00,2020-02-20,2,28.00,Jabas,15.00,1,Venta huevos febrero reducida
+9,55,4,350.00,2020-02-22,2,14.00,Unidades,25.00,1,Venta gallinas viejas
+10,6,9,600.00,2020-02-24,1,1.00,Servicio,600.00,1,Servicio reproductor febrero
+11,1,1,2800.00,2020-04-20,1,280.00,litros,10.00,1,venta leche abril
+12,220,2,900.00,2020-04-20,2,900.00,huevos,1.00,1,venta huevos abril
+13,1,1,6200.00,2020-05-15,1,620.00,litros,10.00,1,venta leche mayo
+14,220,2,2400.00,2020-05-15,2,2400.00,huevos,1.00,1,venta huevos mayo
+15,220,2,2400.00,2020-05-15,2,2400.00,huevos,1.00,1,venta huevos mayo
+16,220,2,850.00,2020-05-18,2,25.00,pollitos,34.00,1,venta pollitos bebe
+17,1,1,4500.00,2020-05-20,1,300.00,kg carne,15.00,1,venta carne bovina
+18,1,1,5200.00,2020-06-20,1,260.00,litros,20.00,,venta leche junio
+19,150,2,1800.00,2020-06-21,2,900.00,huevos,2.00,,venta huevos junio
+20,170,2,700.00,2020-06-24,2,35.00,pollitos,20.00,,venta pollitos
+21,1,1,6800.00,2020-07-20,1,340.00,litros,20.00,,venta leche julio
+22,150,2,2600.00,2020-07-21,2,130.00,jabas,20.00,,venta huevos por jabas
+23,170,2,1400.00,2020-07-22,2,70.00,pollitos,20.00,,venta pollitos bebe
+24,20,1,4200.00,2020-07-23,1,210.00,kg carne,20.00,,venta carne bovina
+25,21,1,1800.00,2020-07-24,2,90.00,kg carne,20.00,,venta carne gallina
+26,22,1,9000.00,2020-07-25,1,1.00,vaca viva,9000.00,,venta vaca viva
+27,1,1,2500.00,2020-07-27,1,1.00,alquiler,2500.00,,alquiler de corral y maquinaria
+28,1,1,5400.00,2020-07-18,1,270.00,litros,20.00,,venta leche julio
+29,150,2,2400.00,2020-07-19,2,120.00,jabas,20.00,,venta huevos julio
+30,170,2,1000.00,2020-07-20,2,50.00,pollitos,20.00,,venta pollitos bebe
+31,22,1,8200.00,2020-07-22,1,1.00,vaca viva,8200.00,,venta vaca viva
+32,23,1,3600.00,2020-07-23,1,180.00,kg carne,20.00,,venta carne bovina
+33,24,2,1500.00,2020-07-24,2,75.00,kg carne,20.00,,venta carne gallina
+34,1,1,3000.00,2020-07-27,1,1.00,alquiler,3000.00,,alquiler maquinaria
+35,1,1,1800.00,2020-08-22,1,120.00,litros,15.00,,venta leche baja
+36,150,2,700.00,2020-08-22,2,20.00,jabas,35.00,,venta huevos reducida
+37,1,1,6200.00,2020-09-20,1,410.00,litros,15.00,,venta leche septiembre
+38,150,2,3200.00,2020-09-20,2,85.00,jabas,38.00,,venta huevos septiembre
+39,160,2,2100.00,2020-09-24,2,70.00,pollitos,30.00,,venta pollitos bebe
+40,1,1,9200.00,2020-10-20,1,610.00,litros,15.00,,venta leche octubre
+41,180,2,5400.00,2020-10-21,2,140.00,jabas,38.00,,venta huevos octubre
+42,200,2,3100.00,2020-10-22,2,105.00,pollitos,30.00,,venta pollitos bebe
+43,15,1,14500.00,2020-10-24,1,2.00,vacas,7250.00,,venta vacas reproductoras
+44,1,1,13200.00,2020-11-20,1,880.00,litros,15.00,,venta leche noviembre
+45,220,2,8400.00,2020-11-21,2,220.00,jabas,38.00,,venta huevos noviembre
+46,250,2,5200.00,2020-11-22,2,170.00,pollitos,30.00,,venta pollitos bebe
+47,18,1,18500.00,2020-11-25,1,3.00,vacas,6166.00,,venta vacas reproductoras
+48,25,1,9200.00,2020-11-26,1,1.00,toro,9200.00,,venta toro reproductor
+49,1,1,4200.00,2020-12-22,1,280.00,litros,15.00,,venta leche diciembre
+50,200,2,2400.00,2020-12-23,2,60.00,jabas,40.00,,venta huevos diciembre
+51,210,2,1600.00,2020-12-24,2,45.00,pollitos,35.00,,venta pollitos diciembre
+52,1,1,18200.00,2021-02-20,1,1200.00,litros,15.00,,venta leche febrero
+53,200,2,9200.00,2021-03-12,2,240.00,jabas,38.00,,venta huevos marzo
+54,250,2,6200.00,2021-04-15,2,180.00,pollitos,34.00,,venta pollitos abril
+55,18,1,21500.00,2021-05-10,1,3.00,vacas,7166.00,,venta vacas mayo
+56,25,1,9800.00,2021-06-10,1,1.00,toro,9800.00,,venta toro junio
+57,1,1,6200.00,2021-01-20,1,420.00,litros,15.00,,venta leche enero
+58,1,1,14500.00,2021-02-20,1,950.00,litros,15.00,,venta leche febrero
+59,1,1,4200.00,2021-03-20,1,280.00,litros,15.00,,venta leche marzo
+60,1,1,16800.00,2021-04-20,1,1120.00,litros,15.00,,venta leche abril
+61,1,1,18200.00,2021-05-20,1,1210.00,litros,15.00,,venta leche mayo
+62,1,1,19400.00,2021-06-20,1,1290.00,litros,15.00,,venta leche junio
+63,200,2,2200.00,2021-01-22,2,60.00,jabas,36.00,,venta huevos enero
+64,200,2,7200.00,2021-02-22,2,190.00,jabas,38.00,,venta huevos febrero
+65,200,2,2800.00,2021-03-22,2,70.00,jabas,40.00,,venta huevos marzo
+66,200,2,8400.00,2021-04-22,2,220.00,jabas,38.00,,venta huevos abril
+67,200,2,9200.00,2021-05-22,2,240.00,jabas,38.00,,venta huevos mayo
+68,200,2,9800.00,2021-06-22,2,260.00,jabas,38.00,,venta huevos junio
+69,210,2,5200.00,2021-05-25,2,120.00,pollitos,43.00,,venta pollitos bb
+70,15,1,21000.00,2021-06-10,1,3.00,vacas,7000.00,,venta vacas vivas
+71,18,1,9800.00,2021-06-12,1,1.00,toro,9800.00,,venta toro reproductor
+148,433,1,6200.00,2021-01-05,1,420.00,litros,15.00,,venta leche enero
+149,432,1,5200.00,2021-01-08,1,1.00,vaca,5200.00,,venta vaca viva
+150,431,1,3400.00,2021-01-10,1,180.00,kg carne,19.00,,venta carne bovina
+151,430,1,1200.00,2021-01-15,1,1.00,alquiler,1200.00,,alquiler corral
+152,429,1,600.00,2021-01-18,1,1.00,otros,600.00,,venta estiércol
+153,428,1,14500.00,2021-02-05,1,950.00,litros,15.00,,venta leche febrero
+154,427,1,7200.00,2021-02-08,1,1.00,vaca,7200.00,,venta vaca viva
+155,426,1,5200.00,2021-02-10,1,260.00,kg carne,20.00,,venta carne bovina
+156,425,1,1800.00,2021-02-15,1,1.00,alquiler,1800.00,,alquiler terreno
+157,424,1,900.00,2021-02-18,1,1.00,otros,900.00,,venta abono
+158,423,1,4200.00,2021-03-05,1,280.00,litros,15.00,,venta leche marzo
+159,422,1,3500.00,2021-03-08,1,1.00,vaca,3500.00,,venta emergencia
+160,421,1,2200.00,2021-03-10,1,110.00,kg carne,20.00,,venta carne bovina
+161,420,1,500.00,2021-03-15,1,1.00,alquiler,500.00,,alquiler parcial
+162,419,1,300.00,2021-03-18,1,1.00,otros,300.00,,venta residuos
+163,418,1,16800.00,2021-04-05,1,1120.00,litros,15.00,,venta leche abril
+164,417,1,8400.00,2021-04-08,1,1.00,vaca,8400.00,,venta vaca premium
+165,416,1,6400.00,2021-04-10,1,320.00,kg carne,20.00,,venta carne bovina
+166,414,1,2000.00,2021-04-15,1,1.00,alquiler,2000.00,,alquiler maquinaria
+167,413,1,1100.00,2021-04-18,1,1.00,otros,1100.00,,venta compost
+168,412,1,18200.00,2021-05-05,1,1210.00,litros,15.00,,venta leche mayo
+169,411,1,9200.00,2021-05-08,1,1.00,vaca,9200.00,,venta vaca reproductora
+170,410,1,7200.00,2021-05-10,1,360.00,kg carne,20.00,,venta carne bovina
+171,409,1,2400.00,2021-05-15,1,1.00,alquiler,2400.00,,alquiler establo
+172,408,1,1500.00,2021-05-18,1,1.00,otros,1500.00,,venta fertilizante
+173,407,1,19400.00,2021-06-05,1,1290.00,litros,15.00,,venta leche junio
+174,406,1,9800.00,2021-06-08,1,1.00,vaca,9800.00,,venta vaca premium
+175,405,1,7800.00,2021-06-10,1,390.00,kg carne,20.00,,venta carne bovina
+176,404,1,2800.00,2021-06-15,1,1.00,alquiler,2800.00,,alquiler maquinaria
+177,403,1,1800.00,2021-06-18,1,1.00,otros,1800.00,,venta abono orgánico
+178,433,1,5200.00,2021-07-03,1,340.00,litros,15.00,,venta leche julio
+179,432,2,1800.00,2021-07-05,2,50.00,jabas,36.00,,venta huevos julio
+180,431,2,1400.00,2021-07-06,2,32.00,pollitos,44.00,,venta pollitos bb
+181,430,1,4200.00,2021-07-08,1,1.00,vaca,4200.00,,venta vaca emergencia
+182,429,1,2600.00,2021-07-10,1,130.00,kg carne,20.00,,venta carne bovina
+183,428,2,700.00,2021-07-12,2,35.00,kg carne,20.00,,venta carne gallina
+184,427,1,900.00,2021-07-15,1,1.00,alquiler,900.00,,alquiler parcial
+185,426,1,300.00,2021-07-18,1,1.00,otros,300.00,,venta residuos
+186,425,2,1200.00,2021-07-22,2,25.00,gallinas,48.00,,venta gallinas descarte
+187,424,1,16800.00,2021-08-03,1,1120.00,litros,15.00,,venta leche agosto
+188,423,2,8400.00,2021-08-05,2,220.00,jabas,38.00,,venta huevos agosto
+189,422,2,5200.00,2021-08-06,2,120.00,pollitos,43.00,,venta pollitos bb
+190,421,1,8400.00,2021-08-08,1,1.00,vaca,8400.00,,venta vaca premium
+191,420,1,6400.00,2021-08-10,1,320.00,kg carne,20.00,,venta carne bovina
+192,419,2,1800.00,2021-08-12,2,90.00,kg carne,20.00,,venta carne gallina
+193,418,1,2000.00,2021-08-15,1,1.00,alquiler,2000.00,,alquiler maquinaria
+194,417,1,1100.00,2021-08-18,1,1.00,otros,1100.00,,venta compost
+195,416,2,2600.00,2021-08-22,2,55.00,gallinas,47.00,,venta gallinas ponedoras
+196,414,1,12400.00,2021-09-03,1,820.00,litros,15.00,,venta leche septiembre
+197,413,2,5400.00,2021-09-05,2,145.00,jabas,37.00,,venta huevos septiembre
+198,412,2,3200.00,2021-09-06,2,75.00,pollitos,42.00,,venta pollitos bb
+199,411,1,6200.00,2021-09-08,1,1.00,vaca,6200.00,,venta vaca lechera
+200,410,1,4200.00,2021-09-10,1,210.00,kg carne,20.00,,venta carne bovina
+201,409,2,1200.00,2021-09-12,2,60.00,kg carne,20.00,,venta carne gallina
+202,408,1,1500.00,2021-09-15,1,1.00,alquiler,1500.00,,alquiler establo
+203,407,1,800.00,2021-09-18,1,1.00,otros,800.00,,venta abono
+204,406,2,1800.00,2021-09-22,2,40.00,gallinas,45.00,,venta gallinas
+205,405,1,19200.00,2021-10-03,1,1280.00,litros,15.00,,venta leche octubre
+206,404,2,9600.00,2021-10-05,2,250.00,jabas,38.00,,venta huevos octubre
+207,403,2,7100.00,2021-10-06,2,160.00,pollitos,44.00,,venta pollitos bb
+208,402,1,9800.00,2021-10-08,1,1.00,vaca,9800.00,,venta vaca premium
+209,401,1,7800.00,2021-10-10,1,390.00,kg carne,20.00,,venta carne bovina
+210,400,2,2600.00,2021-10-12,2,130.00,kg carne,20.00,,venta carne gallina
+211,399,1,2800.00,2021-10-15,1,1.00,alquiler,2800.00,,alquiler maquinaria
+212,398,1,1800.00,2021-10-18,1,1.00,otros,1800.00,,venta fertilizante
+213,397,2,3400.00,2021-10-22,2,70.00,gallinas,48.00,,venta gallinas premium
+214,396,1,7200.00,2021-11-03,1,480.00,litros,15.00,,venta leche noviembre
+215,395,2,2600.00,2021-11-05,2,70.00,jabas,37.00,,venta huevos noviembre
+216,394,2,1600.00,2021-11-06,2,38.00,pollitos,42.00,,venta pollitos bb
+217,393,1,4200.00,2021-11-08,1,1.00,vaca,4200.00,,venta emergencia
+218,392,1,2400.00,2021-11-10,1,120.00,kg carne,20.00,,venta carne bovina
+219,391,2,900.00,2021-11-12,2,45.00,kg carne,20.00,,venta carne gallina
+220,390,1,700.00,2021-11-15,1,1.00,alquiler,700.00,,alquiler parcial
+221,389,1,300.00,2021-11-18,1,1.00,otros,300.00,,venta residuos
+222,388,2,1000.00,2021-11-22,2,22.00,gallinas,45.00,,venta gallinas descarte
+223,387,1,22400.00,2021-12-03,1,1490.00,litros,15.00,,venta leche diciembre
+224,386,2,11200.00,2021-12-05,2,290.00,jabas,38.00,,venta huevos diciembre
+225,385,2,8400.00,2021-12-06,2,190.00,pollitos,44.00,,venta pollitos bb
+226,384,1,10800.00,2021-12-08,1,1.00,vaca,10800.00,,venta vaca premium
+227,383,1,8600.00,2021-12-10,1,430.00,kg carne,20.00,,venta carne bovina
+228,382,2,3200.00,2021-12-12,2,160.00,kg carne,20.00,,venta carne gallina
+229,381,1,3400.00,2021-12-15,1,1.00,alquiler,3400.00,,alquiler maquinaria
+230,380,1,2200.00,2021-12-18,1,1.00,otros,2200.00,,venta fertilizante
+231,379,2,4200.00,2021-12-22,2,85.00,gallinas,49.00,,venta gallinas premium
+259,433,1,18200.00,2022-01-03,1,1210.00,litros,15.00,,venta leche enero
+260,614,2,8400.00,2022-01-05,2,220.00,jabas,38.00,,venta huevos enero
+261,614,2,5200.00,2022-01-06,2,120.00,pollitos,43.00,,venta pollitos bb
+262,433,1,9200.00,2022-01-08,1,1.00,vaca,9200.00,,venta vaca premium
+263,433,1,7200.00,2022-01-10,1,360.00,kg carne,20.00,,venta carne bovina
+264,614,2,1800.00,2022-01-12,2,90.00,kg carne,20.00,,venta carne gallina
+265,433,1,2400.00,2022-01-15,1,1.00,alquiler,2400.00,,alquiler establo
+266,433,1,1500.00,2022-01-18,1,1.00,otros,1500.00,,venta fertilizante
+267,614,2,3200.00,2022-01-22,2,65.00,gallinas,49.00,,venta gallinas premium
+284,433,1,18500.00,2023-01-03,1,1250.00,litros,15.00,,venta leche enero
+285,738,2,8200.00,2023-01-05,2,220.00,jabas,37.00,,venta huevos
+286,738,2,5200.00,2023-01-08,2,120.00,pollitos,43.00,,venta pollitos bb
+287,433,1,9200.00,2023-01-12,1,1.00,vaca,9200.00,,venta vaca
+288,433,1,22800.00,2023-02-03,1,1520.00,litros,15.00,,venta leche febrero
+289,738,2,9600.00,2023-02-05,2,260.00,jabas,37.00,,venta huevos
+290,738,2,6400.00,2023-02-08,2,150.00,pollitos,43.00,,venta pollitos bb
+291,433,1,10800.00,2023-02-12,1,1.00,vaca,10800.00,,venta vaca
+292,77,1,18200.00,2023-03-03,1,1210.00,litros,15.00,,venta leche marzo
+293,78,2,7600.00,2023-03-05,2,205.00,jabas,37.00,,venta huevos marzo
+294,705,2,4800.00,2023-03-08,2,112.00,pollitos,43.00,,venta pollitos marzo
+295,79,1,8600.00,2023-03-12,1,1.00,vaca,8600.00,,venta vaca marzo
+296,80,1,9800.00,2023-04-03,1,650.00,litros,15.00,,venta leche abril
+297,81,2,4200.00,2023-04-05,2,115.00,jabas,36.00,,venta huevos abril
+298,706,2,2600.00,2023-04-08,2,60.00,pollitos,43.00,,venta pollitos abril
+299,82,1,5200.00,2023-04-12,1,1.00,vaca,5200.00,,venta vaca abril
+300,83,1,21200.00,2023-05-03,1,1410.00,litros,15.00,,venta leche mayo
+301,84,2,9200.00,2023-05-05,2,250.00,jabas,37.00,,venta huevos mayo
+302,707,2,6200.00,2023-05-08,2,145.00,pollitos,43.00,,venta pollitos mayo
+303,85,1,10200.00,2023-05-12,1,1.00,vaca,10200.00,,venta vaca mayo
+304,86,1,23800.00,2023-06-03,1,1580.00,litros,15.00,,venta leche junio
+305,87,2,9800.00,2023-06-05,2,265.00,jabas,37.00,,venta huevos junio
+306,708,2,6800.00,2023-06-08,2,158.00,pollitos,43.00,,venta pollitos junio
+307,88,1,11200.00,2023-06-12,1,1.00,vaca,11200.00,,venta vaca junio
+308,101,1,22800.00,2024-01-03,1,1520.00,litros,15.00,,venta leche enero
+309,102,2,9800.00,2024-01-05,2,265.00,jabas,37.00,,venta huevos enero
+310,821,2,6200.00,2024-01-08,2,145.00,pollitos,43.00,,venta pollitos enero
+311,103,1,10800.00,2024-01-12,1,1.00,vaca,10800.00,,venta vaca enero
+312,822,2,4200.00,2024-01-15,2,85.00,gallinas,49.00,,venta gallinas enero
+313,104,1,25200.00,2024-02-03,1,1680.00,litros,15.00,,venta leche febrero
+314,105,2,11200.00,2024-02-05,2,300.00,jabas,37.00,,venta huevos febrero
+315,823,2,7600.00,2024-02-08,2,176.00,pollitos,43.00,,venta pollitos febrero
+316,106,1,12200.00,2024-02-12,1,1.00,vaca,12200.00,,venta vaca febrero
+317,824,2,5200.00,2024-02-15,2,105.00,gallinas,49.00,,venta gallinas febrero
+318,119,1,24800.00,2024-07-03,1,1650.00,litros,15.00,,venta leche julio
+319,120,2,11200.00,2024-07-05,2,300.00,jabas,37.00,,venta huevos julio
+320,833,2,7600.00,2024-07-08,2,176.00,pollitos,43.00,,venta pollitos julio
+321,121,1,12800.00,2024-07-12,1,1.00,vaca,12800.00,,venta vaca julio
+322,834,2,5800.00,2024-07-15,2,118.00,gallinas,49.00,,venta gallinas julio
+323,122,1,26200.00,2024-08-03,1,1750.00,litros,15.00,,venta leche agosto
+324,123,2,11800.00,2024-08-05,2,320.00,jabas,37.00,,venta huevos agosto
+325,835,2,8200.00,2024-08-08,2,190.00,pollitos,43.00,,venta pollitos agosto
+326,124,1,13200.00,2024-08-12,1,1.00,vaca,13200.00,,venta vaca agosto
+327,836,2,6200.00,2024-08-15,2,125.00,gallinas,49.00,,venta gallinas agosto
+337,130,1,31200.00,2025-02-03,1,2080.00,litros,15.00,,venta leche febrero
+338,131,2,15200.00,2025-02-05,2,410.00,jabas,37.00,,venta huevos febrero
+339,985,2,10400.00,2025-02-06,2,242.00,pollitos,43.00,,venta pollitos bb
+340,132,1,16200.00,2025-02-08,1,1.00,vaca,16200.00,,venta vaca premium
+341,986,2,7200.00,2025-02-10,2,145.00,gallinas,49.00,,venta gallinas premium
+342,133,1,9400.00,2025-02-12,1,470.00,kg carne,20.00,,venta carne bovina
+343,987,2,3600.00,2025-02-15,2,180.00,kg carne,20.00,,venta carne gallina
+344,134,1,4200.00,2025-02-18,1,1.00,alquiler,4200.00,,alquiler establo
+345,988,2,2800.00,2025-02-22,2,1.00,otros,2800.00,,venta fertilizante
+346,135,1,34800.00,2025-03-03,1,2320.00,litros,15.00,,venta leche marzo
+347,136,2,17200.00,2025-03-05,2,465.00,jabas,37.00,,venta huevos marzo
+348,989,2,12200.00,2025-03-06,2,284.00,pollitos,43.00,,venta pollitos bb
+349,137,1,18200.00,2025-03-08,1,1.00,vaca,18200.00,,venta vaca premium
+350,990,2,8400.00,2025-03-10,2,168.00,gallinas,50.00,,venta gallinas premium
+351,138,1,11200.00,2025-03-12,1,560.00,kg carne,20.00,,venta carne bovina
+352,991,2,4200.00,2025-03-15,2,210.00,kg carne,20.00,,venta carne gallina
+353,139,1,5200.00,2025-03-18,1,1.00,alquiler,5200.00,,alquiler establo
+354,992,2,3600.00,2025-03-22,2,1.00,otros,3600.00,,venta fertilizante
+355,140,1,38200.00,2025-04-03,1,2550.00,litros,15.00,,venta leche abril
+356,141,2,19200.00,2025-04-05,2,520.00,jabas,37.00,,venta huevos abril
+357,993,2,14200.00,2025-04-06,2,330.00,pollitos,43.00,,venta pollitos bb
+358,142,1,20200.00,2025-04-08,1,1.00,vaca,20200.00,,venta vaca premium
+359,994,2,9200.00,2025-04-10,2,184.00,gallinas,50.00,,venta gallinas premium
+360,143,1,12400.00,2025-04-12,1,620.00,kg carne,20.00,,venta carne bovina
+361,995,2,4800.00,2025-04-15,2,240.00,kg carne,20.00,,venta carne gallina
+362,144,1,6200.00,2025-04-18,1,1.00,alquiler,6200.00,,alquiler establo
+363,996,2,4200.00,2025-04-22,2,1.00,otros,4200.00,,venta fertilizante
+364,145,1,40200.00,2025-05-03,1,2680.00,litros,15.00,,venta leche mayo
+365,146,2,20200.00,2025-05-05,2,545.00,jabas,37.00,,venta huevos mayo
+366,997,2,15200.00,2025-05-06,2,353.00,pollitos,43.00,,venta pollitos bb
+367,147,1,22200.00,2025-05-08,1,1.00,vaca,22200.00,,venta vaca premium
+368,998,2,10200.00,2025-05-10,2,204.00,gallinas,50.00,,venta gallinas premium
+369,148,1,13400.00,2025-05-12,1,670.00,kg carne,20.00,,venta carne bovina
+370,999,2,5200.00,2025-05-15,2,260.00,kg carne,20.00,,venta carne gallina
+371,149,1,7200.00,2025-05-18,1,1.00,alquiler,7200.00,,alquiler establo
+372,1000,2,4800.00,2025-05-22,2,1.00,otros,4800.00,,venta fertilizante
+373,150,1,48200.00,2025-06-03,1,3210.00,litros,15.00,,venta leche junio
+374,151,2,24200.00,2025-06-05,2,655.00,jabas,37.00,,venta huevos junio
+375,1001,2,18200.00,2025-06-06,2,423.00,pollitos,43.00,,venta pollitos bb
+376,152,1,26200.00,2025-06-08,1,1.00,vaca,26200.00,,venta vaca premium
+377,1002,2,12200.00,2025-06-10,2,244.00,gallinas,50.00,,venta gallinas premium
+378,153,1,15400.00,2025-06-12,1,770.00,kg carne,20.00,,venta carne bovina
+379,1003,2,6200.00,2025-06-15,2,310.00,kg carne,20.00,,venta carne gallina
+380,154,1,9200.00,2025-06-18,1,1.00,alquiler,9200.00,,alquiler establo
+381,1004,2,5800.00,2025-06-22,2,1.00,otros,5800.00,,venta fertilizante
+382,155,1,58200.00,2026-01-03,1,3880.00,litros,15.00,,venta leche enero
+383,156,2,28200.00,2026-01-05,2,760.00,jabas,37.00,,venta huevos enero
+384,1301,2,19200.00,2026-01-06,2,446.00,pollitos,43.00,,venta pollitos bb
+385,157,1,34200.00,2026-01-08,1,1.00,vaca,34200.00,,venta vaca premium
+386,1302,2,16200.00,2026-01-10,2,324.00,gallinas,50.00,,venta gallinas premium
+387,158,1,21400.00,2026-01-12,1,1070.00,kg carne,20.00,,venta carne bovina
+388,1303,2,8200.00,2026-01-15,2,410.00,kg carne,20.00,,venta carne gallina
+389,159,1,11200.00,2026-01-18,1,1.00,alquiler,11200.00,,alquiler establo
+390,1304,2,7200.00,2026-01-22,2,1.00,otros,7200.00,,venta fertilizante
+391,160,1,62200.00,2026-02-03,1,4150.00,litros,15.00,,venta leche febrero
+392,161,2,30200.00,2026-02-05,2,815.00,jabas,37.00,,venta huevos febrero
+393,1305,2,21200.00,2026-02-06,2,493.00,pollitos,43.00,,venta pollitos bb
+394,162,1,36200.00,2026-02-08,1,1.00,vaca,36200.00,,venta vaca premium
+395,1306,2,18200.00,2026-02-10,2,364.00,gallinas,50.00,,venta gallinas premium
+396,163,1,23400.00,2026-02-12,1,1170.00,kg carne,20.00,,venta carne bovina
+397,1307,2,9200.00,2026-02-15,2,460.00,kg carne,20.00,,venta carne gallina
+398,164,1,13200.00,2026-02-18,1,1.00,alquiler,13200.00,,alquiler establo
+399,1308,2,8200.00,2026-02-22,2,1.00,otros,8200.00,,venta fertilizante
+400,165,1,38200.00,2026-03-03,1,2550.00,litros,15.00,,venta leche marzo
+401,166,2,19200.00,2026-03-05,2,520.00,jabas,37.00,,venta huevos marzo
+402,1309,2,14200.00,2026-03-06,2,330.00,pollitos,43.00,,venta pollitos bb
+403,167,1,20200.00,2026-03-08,1,1.00,vaca,20200.00,,venta vaca premium
+404,1310,2,9200.00,2026-03-10,2,184.00,gallinas,50.00,,venta gallinas premium
+405,168,1,12400.00,2026-03-12,1,620.00,kg carne,20.00,,venta carne bovina
+406,1311,2,4800.00,2026-03-15,2,240.00,kg carne,20.00,,venta carne gallina
+407,169,1,6200.00,2026-03-18,1,1.00,alquiler,6200.00,,alquiler establo
+408,1312,2,4200.00,2026-03-22,2,1.00,otros,4200.00,,venta fertilizante
+409,170,1,48200.00,2026-04-03,1,3210.00,litros,15.00,,venta leche abril
+410,171,2,24200.00,2026-04-05,2,655.00,jabas,37.00,,venta huevos abril
+411,1313,2,18200.00,2026-04-06,2,423.00,pollitos,43.00,,venta pollitos bb
+412,172,1,26200.00,2026-04-08,1,1.00,vaca,26200.00,,venta vaca premium
+413,1314,2,12200.00,2026-04-10,2,244.00,gallinas,50.00,,venta gallinas premium
+414,173,1,15400.00,2026-04-12,1,770.00,kg carne,20.00,,venta carne bovina
+415,1315,2,6200.00,2026-04-15,2,310.00,kg carne,20.00,,venta carne gallina
+416,174,1,9200.00,2026-04-18,1,1.00,alquiler,9200.00,,alquiler establo
+417,1316,2,5800.00,2026-04-22,2,1.00,otros,5800.00,,venta fertilizante
+418,3,2,4444.00,2020-03-02,1,222.20,kg carne,20.00,,Venta de canales de carne bovina premium
+419,686,3,422.00,2020-03-09,2,844.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+420,686,4,975.60,2020-03-19,2,54.20,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+421,3,1,855.75,2020-03-19,1,244.50,Litros,3.50,,Despacho y venta mayorista de leche fresca
+422,3,2,6888.00,2020-03-21,1,344.40,kg carne,20.00,,Venta de canales de carne bovina premium
+423,686,3,205.50,2020-03-08,2,411.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+424,686,4,1407.60,2020-03-10,2,78.20,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+425,3,2,8600.00,2022-02-15,1,430.00,kg carne,20.00,,Venta de canales de carne bovina premium
+426,686,3,570.50,2022-02-27,2,1141.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+427,686,4,1366.20,2022-02-10,2,75.90,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+428,3,1,632.45,2022-02-12,1,180.70,Litros,3.50,,Despacho y venta mayorista de leche fresca
+429,3,2,7740.00,2022-02-09,1,387.00,kg carne,20.00,,Venta de canales de carne bovina premium
+430,686,3,329.00,2022-02-09,2,658.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+431,686,4,2140.20,2022-02-20,2,118.90,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+432,3,2,8550.00,2022-03-11,1,427.50,kg carne,20.00,,Venta de canales de carne bovina premium
+433,686,3,589.50,2022-03-12,2,1179.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+434,686,4,2340.00,2022-03-15,2,130.00,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+435,3,1,1034.25,2022-03-22,1,295.50,Litros,3.50,,Despacho y venta mayorista de leche fresca
+436,3,2,7320.00,2022-03-13,1,366.00,kg carne,20.00,,Venta de canales de carne bovina premium
+437,686,3,453.50,2022-03-14,2,907.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+438,686,4,2673.00,2022-03-05,2,148.50,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+439,3,2,5636.00,2022-04-05,1,281.80,kg carne,20.00,,Venta de canales de carne bovina premium
+440,686,3,394.00,2022-04-03,2,788.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+441,686,4,2525.40,2022-04-08,2,140.30,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+442,3,1,628.60,2022-04-15,1,179.60,Litros,3.50,,Despacho y venta mayorista de leche fresca
+443,3,2,5510.00,2022-04-10,1,275.50,kg carne,20.00,,Venta de canales de carne bovina premium
+444,686,3,590.00,2022-04-25,2,1180.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+445,686,4,1542.60,2022-04-10,2,85.70,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+446,3,2,6330.00,2022-05-25,1,316.50,kg carne,20.00,,Venta de canales de carne bovina premium
+447,686,3,279.00,2022-05-26,2,558.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+448,686,4,2424.60,2022-05-18,2,134.70,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+449,3,1,384.30,2022-05-25,1,109.80,Litros,3.50,,Despacho y venta mayorista de leche fresca
+450,3,2,4436.00,2022-05-12,1,221.80,kg carne,20.00,,Venta de canales de carne bovina premium
+451,686,3,500.00,2022-05-26,2,1000.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+452,686,4,1614.60,2022-05-05,2,89.70,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+453,3,2,8610.00,2022-06-04,1,430.50,kg carne,20.00,,Venta de canales de carne bovina premium
+454,686,3,553.00,2022-06-10,2,1106.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+455,686,4,1040.40,2022-06-06,2,57.80,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+456,3,1,611.10,2022-06-09,1,174.60,Litros,3.50,,Despacho y venta mayorista de leche fresca
+457,3,2,4480.00,2022-06-20,1,224.00,kg carne,20.00,,Venta de canales de carne bovina premium
+458,686,3,279.00,2022-06-03,2,558.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+459,686,4,2286.00,2022-06-01,2,127.00,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+460,3,2,8990.00,2022-07-17,1,449.50,kg carne,20.00,,Venta de canales de carne bovina premium
+461,686,3,556.00,2022-07-23,2,1112.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+462,686,4,1774.80,2022-07-23,2,98.60,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+463,3,1,806.75,2022-07-03,1,230.50,Litros,3.50,,Despacho y venta mayorista de leche fresca
+464,3,2,5878.00,2022-07-04,1,293.90,kg carne,20.00,,Venta de canales de carne bovina premium
+465,686,3,509.50,2022-07-12,2,1019.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+466,686,4,1854.00,2022-07-10,2,103.00,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+467,3,2,6958.00,2022-08-21,1,347.90,kg carne,20.00,,Venta de canales de carne bovina premium
+468,686,3,378.00,2022-08-11,2,756.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+469,686,4,1459.80,2022-08-14,2,81.10,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+470,3,1,546.35,2022-08-13,1,156.10,Litros,3.50,,Despacho y venta mayorista de leche fresca
+471,3,2,4238.00,2022-08-06,1,211.90,kg carne,20.00,,Venta de canales de carne bovina premium
+472,686,3,413.50,2022-08-16,2,827.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+473,686,4,1870.20,2022-08-22,2,103.90,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+474,3,2,6846.00,2022-09-11,1,342.30,kg carne,20.00,,Venta de canales de carne bovina premium
+475,686,3,510.00,2022-09-21,2,1020.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+476,686,4,2161.80,2022-09-19,2,120.10,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+477,3,1,592.90,2022-09-22,1,169.40,Litros,3.50,,Despacho y venta mayorista de leche fresca
+478,3,2,7452.00,2022-09-03,1,372.60,kg carne,20.00,,Venta de canales de carne bovina premium
+479,686,3,559.50,2022-09-19,2,1119.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+480,686,4,997.20,2022-09-11,2,55.40,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+481,3,2,6770.00,2022-10-08,1,338.50,kg carne,20.00,,Venta de canales de carne bovina premium
+482,686,3,400.00,2022-10-05,2,800.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+483,686,4,1641.60,2022-10-05,2,91.20,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+484,3,1,400.75,2022-10-03,1,114.50,Litros,3.50,,Despacho y venta mayorista de leche fresca
+485,3,2,5910.00,2022-10-08,1,295.50,kg carne,20.00,,Venta de canales de carne bovina premium
+486,686,3,463.00,2022-10-26,2,926.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+487,686,4,1641.60,2022-10-07,2,91.20,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+488,3,2,5234.00,2022-11-01,1,261.70,kg carne,20.00,,Venta de canales de carne bovina premium
+489,686,3,209.00,2022-11-14,2,418.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+490,686,4,1252.80,2022-11-20,2,69.60,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+491,3,1,1045.10,2022-11-10,1,298.60,Litros,3.50,,Despacho y venta mayorista de leche fresca
+492,3,2,4168.00,2022-11-05,1,208.40,kg carne,20.00,,Venta de canales de carne bovina premium
+493,686,3,356.50,2022-11-19,2,713.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+494,686,4,2349.00,2022-11-10,2,130.50,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+495,3,2,5048.00,2022-12-18,1,252.40,kg carne,20.00,,Venta de canales de carne bovina premium
+496,686,3,365.50,2022-12-05,2,731.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+497,686,4,2503.80,2022-12-25,2,139.10,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+498,3,1,973.70,2022-12-15,1,278.20,Litros,3.50,,Despacho y venta mayorista de leche fresca
+499,3,2,6014.00,2022-12-08,1,300.70,kg carne,20.00,,Venta de canales de carne bovina premium
+500,686,3,583.50,2022-12-24,2,1167.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+501,686,4,2035.80,2022-12-09,2,113.10,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+502,3,2,7802.00,2023-07-05,1,390.10,kg carne,20.00,,Venta de canales de carne bovina premium
+503,686,3,413.00,2023-07-03,2,826.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+504,686,4,1128.60,2023-07-12,2,62.70,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+505,3,1,806.05,2023-07-20,1,230.30,Litros,3.50,,Despacho y venta mayorista de leche fresca
+506,3,2,4596.00,2023-07-12,1,229.80,kg carne,20.00,,Venta de canales de carne bovina premium
+507,686,3,317.50,2023-07-25,2,635.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+508,686,4,1659.60,2023-07-11,2,92.20,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+509,3,2,4284.00,2023-08-13,1,214.20,kg carne,20.00,,Venta de canales de carne bovina premium
+510,686,3,273.00,2023-08-03,2,546.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+511,686,4,2493.00,2023-08-20,2,138.50,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+512,3,1,634.20,2023-08-05,1,181.20,Litros,3.50,,Despacho y venta mayorista de leche fresca
+513,3,2,4428.00,2023-08-07,1,221.40,kg carne,20.00,,Venta de canales de carne bovina premium
+514,686,3,503.00,2023-08-09,2,1006.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+515,686,4,1278.00,2023-08-01,2,71.00,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+516,3,2,7094.00,2023-09-27,1,354.70,kg carne,20.00,,Venta de canales de carne bovina premium
+517,686,3,563.50,2023-09-25,2,1127.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+518,686,4,2642.40,2023-09-03,2,146.80,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+519,3,1,1045.10,2023-09-25,1,298.60,Litros,3.50,,Despacho y venta mayorista de leche fresca
+520,3,2,8364.00,2023-09-11,1,418.20,kg carne,20.00,,Venta de canales de carne bovina premium
+521,686,3,398.00,2023-09-07,2,796.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+522,686,4,1522.80,2023-09-04,2,84.60,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+523,3,2,4552.00,2023-10-02,1,227.60,kg carne,20.00,,Venta de canales de carne bovina premium
+524,686,3,206.50,2023-10-16,2,413.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+525,686,4,975.60,2023-10-25,2,54.20,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+526,3,1,756.00,2023-10-19,1,216.00,Litros,3.50,,Despacho y venta mayorista de leche fresca
+527,3,2,8444.00,2023-10-06,1,422.20,kg carne,20.00,,Venta de canales de carne bovina premium
+528,686,3,228.50,2023-10-15,2,457.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+529,686,4,2421.00,2023-10-05,2,134.50,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+530,3,2,8078.00,2023-11-06,1,403.90,kg carne,20.00,,Venta de canales de carne bovina premium
+531,686,3,409.00,2023-11-09,2,818.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+532,686,4,1094.40,2023-11-24,2,60.80,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+533,3,1,535.15,2023-11-11,1,152.90,Litros,3.50,,Despacho y venta mayorista de leche fresca
+534,3,2,4460.00,2023-11-17,1,223.00,kg carne,20.00,,Venta de canales de carne bovina premium
+535,686,3,327.50,2023-11-08,2,655.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+536,686,4,1688.40,2023-11-12,2,93.80,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+537,3,2,8138.00,2023-12-15,1,406.90,kg carne,20.00,,Venta de canales de carne bovina premium
+538,686,3,308.00,2023-12-22,2,616.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+539,686,4,1044.00,2023-12-09,2,58.00,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+540,3,1,742.70,2023-12-03,1,212.20,Litros,3.50,,Despacho y venta mayorista de leche fresca
+541,3,2,5248.00,2023-12-04,1,262.40,kg carne,20.00,,Venta de canales de carne bovina premium
+542,686,3,438.00,2023-12-11,2,876.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+543,686,4,1342.80,2023-12-04,2,74.60,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+544,3,2,7584.00,2024-03-18,1,379.20,kg carne,20.00,,Venta de canales de carne bovina premium
+545,686,3,260.00,2024-03-24,2,520.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+546,686,4,2511.00,2024-03-25,2,139.50,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+547,3,1,961.10,2024-03-19,1,274.60,Litros,3.50,,Despacho y venta mayorista de leche fresca
+548,3,2,4508.00,2024-03-27,1,225.40,kg carne,20.00,,Venta de canales de carne bovina premium
+549,686,3,337.00,2024-03-05,2,674.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+550,686,4,2532.60,2024-03-18,2,140.70,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+551,3,2,6080.00,2024-04-21,1,304.00,kg carne,20.00,,Venta de canales de carne bovina premium
+552,686,3,461.50,2024-04-09,2,923.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+553,686,4,919.80,2024-04-26,2,51.10,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+554,3,1,593.25,2024-04-04,1,169.50,Litros,3.50,,Despacho y venta mayorista de leche fresca
+555,3,2,5674.00,2024-04-04,1,283.70,kg carne,20.00,,Venta de canales de carne bovina premium
+556,686,3,333.00,2024-04-16,2,666.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+557,686,4,2698.20,2024-04-02,2,149.90,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+558,3,2,4422.00,2024-05-13,1,221.10,kg carne,20.00,,Venta de canales de carne bovina premium
+559,686,3,348.00,2024-05-12,2,696.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+560,686,4,930.60,2024-05-10,2,51.70,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+561,3,1,854.00,2024-05-27,1,244.00,Litros,3.50,,Despacho y venta mayorista de leche fresca
+562,3,2,7642.00,2024-05-05,1,382.10,kg carne,20.00,,Venta de canales de carne bovina premium
+563,686,3,594.00,2024-05-14,2,1188.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+564,686,4,2331.00,2024-05-21,2,129.50,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+565,3,2,5520.00,2024-06-23,1,276.00,kg carne,20.00,,Venta de canales de carne bovina premium
+566,686,3,322.00,2024-06-22,2,644.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+567,686,4,2656.80,2024-06-27,2,147.60,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+568,3,1,357.00,2024-06-16,1,102.00,Litros,3.50,,Despacho y venta mayorista de leche fresca
+569,3,2,4208.00,2024-06-18,1,210.40,kg carne,20.00,,Venta de canales de carne bovina premium
+570,686,3,510.50,2024-06-22,2,1021.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+571,686,4,2608.20,2024-06-20,2,144.90,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+572,3,2,5262.00,2024-09-05,1,263.10,kg carne,20.00,,Venta de canales de carne bovina premium
+573,686,3,305.50,2024-09-13,2,611.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+574,686,4,1218.60,2024-09-24,2,67.70,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+575,3,1,879.90,2024-09-08,1,251.40,Litros,3.50,,Despacho y venta mayorista de leche fresca
+576,3,2,4114.00,2024-09-24,1,205.70,kg carne,20.00,,Venta de canales de carne bovina premium
+577,686,3,485.00,2024-09-03,2,970.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+578,686,4,2503.80,2024-09-11,2,139.10,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+579,3,2,8554.00,2024-10-11,1,427.70,kg carne,20.00,,Venta de canales de carne bovina premium
+580,686,3,328.50,2024-10-09,2,657.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+581,686,4,1038.60,2024-10-22,2,57.70,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+582,3,1,918.75,2024-10-14,1,262.50,Litros,3.50,,Despacho y venta mayorista de leche fresca
+583,3,2,7008.00,2024-10-22,1,350.40,kg carne,20.00,,Venta de canales de carne bovina premium
+584,686,3,538.50,2024-10-07,2,1077.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+585,686,4,2385.00,2024-10-18,2,132.50,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+586,3,2,4922.00,2024-11-07,1,246.10,kg carne,20.00,,Venta de canales de carne bovina premium
+587,686,3,579.00,2024-11-23,2,1158.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+588,686,4,1819.80,2024-11-19,2,101.10,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+589,3,1,670.60,2024-11-08,1,191.60,Litros,3.50,,Despacho y venta mayorista de leche fresca
+590,3,2,4692.00,2024-11-22,1,234.60,kg carne,20.00,,Venta de canales de carne bovina premium
+591,686,3,222.00,2024-11-18,2,444.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+592,686,4,1188.00,2024-11-04,2,66.00,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+593,3,2,4970.00,2024-12-06,1,248.50,kg carne,20.00,,Venta de canales de carne bovina premium
+594,686,3,575.00,2024-12-09,2,1150.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+595,686,4,937.80,2024-12-22,2,52.10,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+596,3,1,674.80,2024-12-26,1,192.80,Litros,3.50,,Despacho y venta mayorista de leche fresca
+597,3,2,6378.00,2024-12-05,1,318.90,kg carne,20.00,,Venta de canales de carne bovina premium
+598,686,3,547.50,2024-12-05,2,1095.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+599,686,4,1357.20,2024-12-14,2,75.40,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+600,3,2,8178.00,2025-01-03,1,408.90,kg carne,20.00,,Venta de canales de carne bovina premium
+601,686,3,222.50,2025-01-22,2,445.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+602,686,4,2655.00,2025-01-18,2,147.50,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+603,3,1,732.90,2025-01-11,1,209.40,Litros,3.50,,Despacho y venta mayorista de leche fresca
+604,3,2,6364.00,2025-01-26,1,318.20,kg carne,20.00,,Venta de canales de carne bovina premium
+605,686,3,287.50,2025-01-07,2,575.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+606,686,4,1431.00,2025-01-15,2,79.50,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+607,3,2,7906.00,2025-07-10,1,395.30,kg carne,20.00,,Venta de canales de carne bovina premium
+608,686,3,528.50,2025-07-03,2,1057.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+609,686,4,1904.40,2025-07-06,2,105.80,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+610,3,1,540.05,2025-07-13,1,154.30,Litros,3.50,,Despacho y venta mayorista de leche fresca
+611,3,2,6442.00,2025-07-18,1,322.10,kg carne,20.00,,Venta de canales de carne bovina premium
+612,686,3,587.50,2025-07-17,2,1175.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+613,686,4,1206.00,2025-07-02,2,67.00,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+614,3,2,7952.00,2025-08-04,1,397.60,kg carne,20.00,,Venta de canales de carne bovina premium
+615,686,3,209.50,2025-08-22,2,419.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+616,686,4,1265.40,2025-08-13,2,70.30,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+617,3,1,522.20,2025-08-13,1,149.20,Litros,3.50,,Despacho y venta mayorista de leche fresca
+618,3,2,8480.00,2025-08-23,1,424.00,kg carne,20.00,,Venta de canales de carne bovina premium
+619,686,3,542.00,2025-08-08,2,1084.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+620,686,4,2124.00,2025-08-19,2,118.00,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+621,3,2,8262.00,2025-09-12,1,413.10,kg carne,20.00,,Venta de canales de carne bovina premium
+622,686,3,397.00,2025-09-04,2,794.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+623,686,4,934.20,2025-09-25,2,51.90,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+624,3,1,482.30,2025-09-03,1,137.80,Litros,3.50,,Despacho y venta mayorista de leche fresca
+625,3,2,7022.00,2025-09-02,1,351.10,kg carne,20.00,,Venta de canales de carne bovina premium
+626,686,3,495.00,2025-09-04,2,990.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+627,686,4,1686.60,2025-09-27,2,93.70,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+628,3,2,8170.00,2025-10-21,1,408.50,kg carne,20.00,,Venta de canales de carne bovina premium
+629,686,3,275.50,2025-10-09,2,551.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+630,686,4,2230.20,2025-10-09,2,123.90,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+631,3,1,665.00,2025-10-10,1,190.00,Litros,3.50,,Despacho y venta mayorista de leche fresca
+632,3,2,6588.00,2025-10-11,1,329.40,kg carne,20.00,,Venta de canales de carne bovina premium
+633,686,3,495.50,2025-10-15,2,991.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+634,686,4,2327.40,2025-10-19,2,129.30,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+635,3,2,7332.00,2025-11-23,1,366.60,kg carne,20.00,,Venta de canales de carne bovina premium
+636,686,3,364.00,2025-11-20,2,728.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+637,686,4,1902.60,2025-11-04,2,105.70,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+638,3,1,576.80,2025-11-25,1,164.80,Litros,3.50,,Despacho y venta mayorista de leche fresca
+639,3,2,8172.00,2025-11-08,1,408.60,kg carne,20.00,,Venta de canales de carne bovina premium
+640,686,3,461.50,2025-11-05,2,923.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+641,686,4,1726.20,2025-11-03,2,95.90,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+642,3,2,4962.00,2025-12-22,1,248.10,kg carne,20.00,,Venta de canales de carne bovina premium
+643,686,3,205.00,2025-12-12,2,410.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+644,686,4,2379.60,2025-12-09,2,132.20,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+645,3,1,782.60,2025-12-17,1,223.60,Litros,3.50,,Despacho y venta mayorista de leche fresca
+646,3,2,5028.00,2025-12-09,1,251.40,kg carne,20.00,,Venta de canales de carne bovina premium
+647,686,3,286.50,2025-12-17,2,573.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+648,686,4,1247.40,2025-12-09,2,69.30,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+649,3,2,6912.00,2026-05-06,1,345.60,kg carne,20.00,,Venta de canales de carne bovina premium
+650,686,3,555.00,2026-05-21,2,1110.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+651,686,4,927.00,2026-05-06,2,51.50,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+652,3,1,887.60,2026-05-26,1,253.60,Litros,3.50,,Despacho y venta mayorista de leche fresca
+653,3,2,6472.00,2026-05-01,1,323.60,kg carne,20.00,,Venta de canales de carne bovina premium
+654,686,3,392.50,2026-05-27,2,785.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+655,686,4,1251.00,2026-05-19,2,69.50,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+656,3,2,5456.00,2026-06-18,1,272.80,kg carne,20.00,,Venta de canales de carne bovina premium
+657,686,3,469.50,2026-06-15,2,939.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+658,686,4,2602.80,2026-06-12,2,144.60,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+659,3,1,666.40,2026-06-20,1,190.40,Litros,3.50,,Despacho y venta mayorista de leche fresca
+660,3,2,8630.00,2026-06-12,1,431.50,kg carne,20.00,,Venta de canales de carne bovina premium
+661,686,3,534.00,2026-06-01,2,1068.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+662,686,4,2268.00,2026-06-07,2,126.00,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+663,3,2,8648.00,2026-07-17,1,432.40,kg carne,20.00,,Venta de canales de carne bovina premium
+664,686,3,260.50,2026-07-17,2,521.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+665,686,4,1567.80,2026-07-03,2,87.10,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+666,3,1,456.05,2026-07-08,1,130.30,Litros,3.50,,Despacho y venta mayorista de leche fresca
+667,3,2,6146.00,2026-07-04,1,307.30,kg carne,20.00,,Venta de canales de carne bovina premium
+668,686,3,588.50,2026-07-10,2,1177.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+669,686,4,1195.20,2026-07-23,2,66.40,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+670,3,2,5930.00,2026-08-17,1,296.50,kg carne,20.00,,Venta de canales de carne bovina premium
+671,686,3,263.50,2026-08-23,2,527.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+672,686,4,2050.20,2026-08-25,2,113.90,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+673,3,1,845.95,2026-08-12,1,241.70,Litros,3.50,,Despacho y venta mayorista de leche fresca
+674,3,2,6186.00,2026-08-05,1,309.30,kg carne,20.00,,Venta de canales de carne bovina premium
+675,686,3,509.00,2026-08-20,2,1018.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+676,686,4,2359.80,2026-08-16,2,131.10,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+677,3,2,7530.00,2026-09-04,1,376.50,kg carne,20.00,,Venta de canales de carne bovina premium
+678,686,3,214.50,2026-09-02,2,429.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+679,686,4,1297.80,2026-09-05,2,72.10,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+680,3,1,857.85,2026-09-19,1,245.10,Litros,3.50,,Despacho y venta mayorista de leche fresca
+681,3,2,7050.00,2026-09-10,1,352.50,kg carne,20.00,,Venta de canales de carne bovina premium
+682,686,3,327.00,2026-09-08,2,654.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+683,686,4,1270.80,2026-09-26,2,70.60,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+684,3,2,7312.00,2026-10-01,1,365.60,kg carne,20.00,,Venta de canales de carne bovina premium
+685,686,3,316.00,2026-10-03,2,632.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+686,686,4,2408.40,2026-10-13,2,133.80,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+687,3,1,654.50,2026-10-21,1,187.00,Litros,3.50,,Despacho y venta mayorista de leche fresca
+688,3,2,5860.00,2026-10-17,1,293.00,kg carne,20.00,,Venta de canales de carne bovina premium
+689,686,3,227.00,2026-10-25,2,454.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+690,686,4,1623.60,2026-10-03,2,90.20,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+691,3,2,5798.00,2026-11-03,1,289.90,kg carne,20.00,,Venta de canales de carne bovina premium
+692,686,3,339.00,2026-11-11,2,678.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+693,686,4,1648.80,2026-11-12,2,91.60,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+694,3,1,712.60,2026-11-14,1,203.60,Litros,3.50,,Despacho y venta mayorista de leche fresca
+695,3,2,5532.00,2026-11-19,1,276.60,kg carne,20.00,,Venta de canales de carne bovina premium
+696,686,3,399.50,2026-11-25,2,799.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+697,686,4,1182.60,2026-11-05,2,65.70,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+698,3,2,6402.00,2026-12-06,1,320.10,kg carne,20.00,,Venta de canales de carne bovina premium
+699,686,3,567.50,2026-12-14,2,1135.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+700,686,4,1249.20,2026-12-20,2,69.40,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte
+701,3,1,746.90,2026-12-26,1,213.40,Litros,3.50,,Despacho y venta mayorista de leche fresca
+702,3,2,6116.00,2026-12-05,1,305.80,kg carne,20.00,,Venta de canales de carne bovina premium
+703,686,3,205.00,2026-12-07,2,410.00,Unidades,0.50,,Comercialización de javas de huevos frescos
+704,686,4,1936.80,2026-12-22,2,107.60,kg carne,18.00,,Despacho de lotes de carne de gallina de descarte

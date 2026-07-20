@@ -1,0 +1,6 @@
+id_categoria,id_tipo_animal,nombre
+1,1,Vaca adulta
+2,1,Toro reproductor
+3,1,Cria bovina
+4,2,Gallina ponedora
+5,2,Gallina nueva

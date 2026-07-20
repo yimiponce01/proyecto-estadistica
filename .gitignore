@@ -1,0 +1,38 @@
+# ===============================
+# Archivos temporales de R
+# ===============================
+
+.Rhistory
+.RData
+.Ruserdata
+
+# ===============================
+# Archivos temporales de LaTeX
+# ===============================
+
+*.aux
+*.log
+*.out
+*.toc
+*.tex
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# ===============================
+# Archivos temporales de Quarto
+# ===============================
+
+.quarto/
+
+# ===============================
+# Configuración de RStudio
+# ===============================
+
+.Rproj.user/
+
+# ===============================
+# PDF generado
+# ===============================
+
+informe.pdf

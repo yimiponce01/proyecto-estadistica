@@ -1,0 +1,5 @@
+id_tipo_enfermedad,id_tipo_animal,nombre
+1,1,Mastitis
+2,1,Brucelosis
+6,2,Moquillo aviar
+7,2,Parasitos avicolas

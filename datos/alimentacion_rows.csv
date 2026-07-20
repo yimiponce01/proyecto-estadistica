@@ -1,0 +1,5 @@
+id_alimentacion,id_animal,cantidad_kg,fecha,id_tipo_animal,id_tipo_alimento,costo_unitario,costo_total
+1,1,120.00,2020-01-03,1,1,30.00,3600.00
+2,2,80.00,2020-01-03,1,2,30.00,2400.00
+3,54,90.00,2020-01-04,2,4,25.00,2250.00
+4,55,90.00,2020-01-04,2,5,25.00,2250.00

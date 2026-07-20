@@ -1,0 +1,8 @@
+id_tipo_movimiento,nombre,impacto
+1,Compra,Gasto
+2,Venta,Ingreso
+3,Alquiler,Ingreso
+4,Enfermedad,Gasto
+5,Vacunacion,Gasto
+6,Muerte,Perdida
+7,Nacimiento,Neutro

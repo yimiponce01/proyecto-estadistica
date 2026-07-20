@@ -1,0 +1,2351 @@
+---
+title: ""
+author: ""
+lang: es
+
+execute:
+  echo: false
+  warning: false
+  message: false
+
+format:
+
+  html:
+    css: styles.css
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    toc-location: left
+    number-sections: true
+    page-layout: full
+
+  pdf:
+       documentclass: article
+       toc: true
+       toc-depth: 3
+       number-sections: true
+       colorlinks: true
+
+editor: visual
+---
+
+```{r}
+#| include: false
+
+source("tablas/estilo_pastel.R")
+source("tablas/estilo_graficos.R")
+source("tablas/estilo_apa.R")
+source("calculos.R")
+source("tablas/categoria.R")
+source("tablas/raza.R")
+source("tablas/sexo.R") 
+source("tablas/estado.R")
+source("tablas/incubacion.R")
+source("tablas/nacimientos.R")
+source("tablas/nacimientos_medidas.R")
+source("tablas/muertes.R")
+source("tablas/muertes_medidas.R")
+source("tablas/animales.R")
+source("tablas/pollitos_incubados.R")
+source("tablas/leche.R")
+source("tablas/huevos.R")
+source("tablas/gastos.R")
+source("tablas/ingresos.R")
+source("tablas/gastos.R")
+source("tablas/resumen_variables.R")
+source("tablas/dataset.R")
+
+source("graficos/raza_barra.R")
+source("graficos/raza_pastel.R")
+source("graficos/sexo_barra.R")
+source("graficos/sexo_pastel.R")
+source("graficos/categoria_barra.R")
+source("graficos/categoria_pastel.R")
+source("graficos/estado_barra.R")
+source("graficos/estado_pastel.R")
+source("graficos/incubacion_barra.R")
+source("graficos/incubacion_pastel.R")
+source("graficos/nacimientos_barra.R")
+source("graficos/muertes_barra.R")
+source("graficos/animales_barra.R")
+source("graficos/pareto.R")
+source("graficos/estado_pareto.R")
+source("graficos/incubacion_pareto.R")
+source("tablas/pollitos_incubados_grafico.R")
+
+knitr::opts_chunk$set(
+  fig.align = "center",
+  fig.width = 8,
+  fig.height = 5,
+  dpi = 300,
+  fig.asp = 0.62,
+  out.width = "90%"
+)
+```
+
+::::::::: cover-page
+::: university
+UNIVERSIDAD NACIONAL AGRARIA DE LA SELVA
+:::
+
+::: faculty
+FACULTAD DE INGENIERÍA EN INFORMÁTICA Y SISTEMAS
+:::
+
+::: school
+ESCUELA ACADÉMICA PROFESIONAL DE INGENIERÍA EN<br>
+
+INFORMÁTICA Y SISTEMAS
+:::
+
+::: logos
+<img src="img/logo_unas.png"/>
+
+<img src="img/logo_fiis.png"/>
+:::
+
+::: report-title
+ANÁLISIS ESTADÍSTICO DESCRIPTIVO DE LOS INDICADORES PRODUCTIVOS Y FINANCIEROS DE PONCEAGROSYSTEM
+:::
+
++------------+---+------------------------------+
+|            |   |                              |
++============+===+==============================+
+| ASIGNATURA | : | Estadística y Probabilidades |
++------------+---+------------------------------+
+| DOCENTE    | : | Bermúdez Pino, Wilmer Julio  |
++------------+---+------------------------------+
+| INTEGRANTE | : | Yimi Kevin Ponce Rojas       |
++------------+---+------------------------------+
+
+::: footer
+Tingo María – 2026
+:::
+:::::::::
+
+\newpage
+
+# INTRODUCCIÓN
+
+En la actualidad, los sistemas de información desempeñan un papel fundamental en la gestión y administración de las actividades productivas, ya que permiten almacenar, organizar y analizar grandes volúmenes de datos para apoyar la toma de decisiones. En el sector agropecuario, el registro adecuado de información relacionada con la producción animal, los ingresos económicos, los gastos operativos y el control de inventarios contribuye a mejorar la eficiencia de los procesos, optimizar la planificación y fortalecer la gestión de los recursos.
+
+PonceAgroSystem es un sistema de gestión agropecuaria desarrollado para registrar y administrar la información correspondiente a las áreas de producción y finanzas de una explotación agropecuaria. Su base de datos almacena información sobre bovinos y aves de corral, incluyendo registros de nacimientos, muertes, alimentación, producción, ingresos, gastos y otros eventos relacionados con la actividad productiva.
+
+El presente informe utiliza la base de datos de PonceAgroSystem como fuente de información para aplicar técnicas de estadística descriptiva. A partir de los registros almacenados en el sistema, se realizará la clasificación de variables cualitativas y cuantitativas, la elaboración de tablas de frecuencia y el cálculo de medidas de tendencia central y de dispersión, con el propósito de describir el comportamiento de los datos y facilitar su interpretación.
+
+Las variables seleccionadas para el análisis incluyen aspectos productivos y financieros, tales como la categoría del animal, la raza, el sexo, el estado del animal, el estado de incubación, los nacimientos registrados, las muertes registradas, la cantidad de animales, los pollitos incubados, la producción de leche, la producción de huevos, los ingresos económicos y los gastos económicos. Estas variables permiten obtener una visión general del funcionamiento del sistema y del comportamiento de la información registrada.
+
+Finalmente, el análisis estadístico permitirá identificar patrones, tendencias y características relevantes dentro de los datos almacenados en PonceAgroSystem, demostrando la utilidad de la estadística descriptiva como herramienta para resumir, organizar e interpretar información proveniente de una base de datos real. De esta manera, los resultados obtenidos servirán como apoyo para comprender el comportamiento de las variables productivas y financieras registradas en el sistema.
+
+# OBJETIVOS
+
+## Objetivo General
+
+Analizar estadísticamente los datos productivos y financieros registrados en la base de datos de PonceAgroSystem mediante la aplicación de técnicas de estadística descriptiva, con la finalidad de organizar, resumir e interpretar la información almacenada en el sistema.
+
+## Objetivos Específicos
+
+- Clasificar las variables de la base de datos de PonceAgroSystem en cualitativas y cuantitativas según sus características.
+
+- Elaborar tablas de frecuencia para las variables seleccionadas, permitiendo describir la distribución de los datos registrados en el sistema.
+
+- Calcular medidas de tendencia central, tales como mediana, moda, media geométrica y media armónica, para analizar el comportamiento de las variables cuantitativas.
+
+- Determinar medidas de dispersión, como la varianza, desviación estándar y coeficiente de variación, con el fin de evaluar la variabilidad de los datos.
+
+- Interpretar los resultados obtenidos para identificar patrones y características relevantes en las áreas de producción y finanzas registradas en PonceAgroSystem.
+
+- Demostrar la aplicación de la estadística descriptiva utilizando una base de datos real proveniente de un sistema de gestión agropecuaria.
+
+# METODOLOGÍA
+
+## Tipo y Diseño de Investigación
+
+### Tipo de Investigación
+
+La presente investigación es de tipo descriptiva, ya que tiene como finalidad analizar, organizar y describir los datos almacenados en la base de datos de PonceAgroSystem mediante el uso de técnicas de estadística descriptiva. El estudio se enfoca en identificar las características de las variables productivas y financieras registradas en el sistema, sin intervenir ni modificar los datos observados.
+
+### Diseño de Investigación
+
+El diseño de investigación es no experimental y transversal. Es no experimental porque los datos son observados tal como se encuentran registrados en la base de datos, sin manipulación de variables. Asimismo, es transversal debido a que la información es analizada en un único periodo de tiempo, considerando los registros disponibles en el momento de realizar el estudio.
+
+## Unidad de Observación
+
+La unidad de observación está conformada por cada uno de los registros almacenados en la base de datos de PonceAgroSystem. Cada registro corresponde a información relacionada con las actividades productivas y financieras del sistema agropecuario, incluyendo datos sobre animales, producción, ingresos, gastos, nacimientos, muertes e incubación.
+
+## Variables
+
+Las variables seleccionadas para el análisis estadístico son las siguientes:
+
+**Variables cualitativas**
+
+- Área de Producción.
+- Raza de Animal.
+- Tipo de Producción.
+- Tipo de Gasto.
+- Tipo de Alimento.
+
+**Variables cuantitativas discretas**
+
+- Nacimientos Registrados.
+- Muertes Registradas.
+- Animales Registrados.
+- Pollitos Incubados.
+
+**Variables cuantitativas continuas**
+
+- Producción de Leche.
+- Producción de Huevos.
+- Ingresos Económicos.
+- Gastos Económicos.
+
+## Población y Muestra
+
+### Población
+
+La población está constituida por todos los registros almacenados en la base de datos de PonceAgroSystem relacionados con las áreas de producción y finanzas. Esta información incluye datos de bovinos, aves de corral, producción, alimentación, nacimientos, muertes, ingresos y gastos registrados en el sistema.
+
+### Muestra
+
+La muestra estuvo conformada por los registros disponibles en las tablas de la base de datos de PonceAgroSystem correspondientes a las variables analizadas. Para el desarrollo del estudio se empleó un muestreo no probabilístico de tipo intencional, seleccionando únicamente los registros que contenían información válida y completa para el análisis estadístico descriptivo. En total, se analizaron registros provenientes de las tablas de animales (1528 registros), producción (2754), ingresos (576), gastos (566), nacimientos (190), muertes (647) e incubación (149).
+
+## Registro y Gestión de Datos
+
+El conjunto de datos utilizado en la investigación proviene de la base de datos de PonceAgroSystem alojada en Supabase. Los datos fueron obtenidos directamente de las tablas relacionadas con la gestión agropecuaria y financiera del sistema, permitiendo trabajar con información real generada durante el funcionamiento de la aplicación.
+
+![Base de datos utilizada en PonceAgroSystem.](img/supabase.png){#fig-supabase fig-align="center" width="40%"}
+
+### Descripción del Conjunto de Datos
+
+Con el propósito de desarrollar el análisis estadístico descriptivo, se seleccionó un conjunto de tablas pertenecientes a la base de datos relacional de PonceAgroSystem. Estas tablas almacenan información correspondiente a la gestión pecuaria y financiera del sistema, incluyendo registros de animales, producción, incubación, nacimientos, muertes e información económica.
+
+A partir de estas tablas se seleccionaron las variables más representativas para el estudio, las cuales fueron clasificadas en variables cualitativas, cuantitativas discretas y cuantitativas continuas. Esta selección permitió aplicar las técnicas de estadística descriptiva adecuadas para resumir, organizar e interpretar la información registrada en la base de datos.
+
+```{r}
+#| label: tbl-dataset
+#| tbl-cap: "Tablas utilizadas para el análisis estadístico"
+
+tabla_dataset |>
+  estilo_apa()
+```
+
+La Tabla tabla dataset presenta las principales tablas de la base de datos utilizadas durante el desarrollo del análisis estadístico. Cada una de ellas almacena información específica relacionada con la gestión agropecuaria y financiera de PonceAgroSystem. La integración de estos datos permitió seleccionar las variables necesarias para describir el comportamiento de los procesos productivos, reproductivos y económicos registrados en el sistema.
+
+## Instrumentos de Recolección de Datos
+
+La información fue obtenida mediante consultas realizadas a la base de datos de PonceAgroSystem en Supabase. Posteriormente, los datos fueron exportados y procesados utilizando herramientas informáticas para su organización, depuración y análisis estadístico.
+
+## Análisis y Procesamiento de Datos
+
+Para el desarrollo del análisis estadístico se siguieron las siguientes etapas:
+
+• Identificación y selección de las variables relevantes dentro de la base de datos.
+
+• Clasificación de las variables en cualitativas, cuantitativas discretas y cuantitativas continuas.
+
+• Elaboración de tablas de frecuencia para describir la distribución de los datos.
+
+• Cálculo de medidas de tendencia central, incluyendo mediana, moda, media geométrica y media armónica.
+
+• Determinación de medidas de dispersión, tales como varianza, desviación estándar y coeficiente de variación.
+
+• Interpretación de los resultados obtenidos mediante tablas y gráficos estadísticos.
+
+• Análisis de los patrones identificados en los datos productivos y financieros registrados en PonceAgroSystem.
+
+# RESULTADOS Y ANÁLISIS
+
+## Clasificación de las Variables
+
+Para el análisis estadístico de la información registrada en PonceAgroSystem, las variables fueron clasificadas de acuerdo con su naturaleza y tipo de medición. Esta clasificación permite seleccionar los métodos estadísticos adecuados para cada variable y facilita la interpretación de los resultados obtenidos.
+
+### Tabla Resumen de Variables
+
+Con el propósito de facilitar la comprensión del análisis estadístico desarrollado en este estudio, la Tabla 1 presenta un resumen de las variables seleccionadas de la base de datos de PonceAgroSystem. En ella se indica el tipo de variable, la escala de medición y la tabla de origen dentro de la base de datos, lo que permite identificar la naturaleza de la información analizada y las técnicas estadísticas aplicadas en cada caso
+
+```{r}
+#| label: tbl-resumen-variables
+#| tbl-cap: "Resumen de las variables analizadas"
+
+tabla_resumen_variables |>
+  estilo_apa()
+```
+
+Como se observa en la Tabla 1, el estudio comprende trece variables, distribuidas en cinco variables cualitativas, cuatro variables cuantitativas discretas y cuatro variables cuantitativas continuas. Esta clasificación permitió seleccionar las técnicas de estadística descriptiva más adecuadas para cada tipo de información. Las variables cualitativas fueron analizadas mediante tablas de frecuencia y gráficos estadísticos, mientras que las variables cuantitativas fueron estudiadas mediante distribuciones de frecuencia, medidas de tendencia central y medidas de dispersión.
+
+### Variables cualitativas (categóricas)
+
+Son aquellas variables que describen características o categorías y no pueden expresarse mediante valores numéricos que permitan realizar operaciones aritméticas.
+
+• Área de Producción → Variable cualitativa nominal.
+
+• Raza de Animal → Variable cualitativa nominal.
+
+• Tipo de Producción → Variable cualitativa nominal.
+
+• Tipo de Gasto → Variable cualitativa nominal.
+
+• Tipo de Alimento → Variable cualitativa nominal.
+
+Estas variables serán analizadas mediante tablas de frecuencia absoluta, frecuencia relativa y frecuencia acumulada porcentual, complementadas con gráficos estadísticos para facilitar su interpretación.
+
+### Variables cuantitativas discretas
+
+Son aquellas variables numéricas cuyos valores corresponden a conteos y se expresan generalmente mediante números enteros.
+
+• Nacimientos Registrados.
+
+• Muertes Registradas.
+
+• Animales Registrados.
+
+• Pollitos Incubados.
+
+Para estas variables se elaborarán tablas de frecuencia y se calcularán medidas de tendencia central y dispersión que permitan describir su comportamiento.
+
+### Variables cuantitativas continuas
+
+Son aquellas variables numéricas que pueden asumir cualquier valor dentro de un intervalo determinado y generalmente provienen de procesos de medición.
+
+• Producción de Leche (litros).
+
+• Producción de Huevos (unidades o producción registrada).
+
+• Ingresos Económicos (S/).
+
+• Gastos Económicos (S/).
+
+Estas variables serán agrupadas en intervalos de clase para la construcción de tablas de distribución de frecuencias y el cálculo de medidas estadísticas descriptivas. Cálculos Estadísticos Aplicados
+
+Para las variables cuantitativas se utilizarán las siguientes medidas descriptivas:
+
+### Medidas de tendencia central
+
+• Mediana muestral (Me).
+
+• Moda muestral (Mo).
+
+• Media geométrica (XG).
+
+• Media armónica (XH).
+
+### Medidas de dispersión
+
+• Varianza muestral (S²).
+
+• Desviación estándar (S).
+
+• Coeficiente de variación porcentual (C.V. %).
+
+Estas medidas permitirán resumir el comportamiento de los datos, evaluar su variabilidad e identificar patrones presentes en la información productiva y financiera almacenada en PonceAgroSystem.
+
+### Fórmulas Estadísticas Utilizadas
+
+Para el análisis de las variables cuantitativas se emplearon diversas medidas de estadística descriptiva con el propósito de resumir el comportamiento de los datos y evaluar su variabilidad. Las fórmulas presentadas a continuación corresponden a las medidas utilizadas durante el desarrollo del estudio y fueron calculadas mediante el lenguaje de programación R.
+
+#### Media Geométrica
+
+Fórmula
+
+$$X_G=\sqrt[n]{x_1x_2x_3\cdots x_n}$$
+
+La media geométrica permite obtener un valor representativo de un conjunto de datos positivos mediante el producto de todas las observaciones. En este estudio se utilizó para complementar el análisis descriptivo de las variables cuantitativas continuas.
+
+#### Media Armónica
+
+Fórmula
+
+$$X_H=\frac{n}{\displaystyle\sum_{i=1}^{n}\frac{1}{x_i}}$$
+
+La media armónica es una medida de tendencia central utilizada cuando los datos representan razones o tasas. Su cálculo permitió comparar el comportamiento de algunas variables cuantitativas desde una perspectiva diferente a la media aritmética.
+
+#### Mediana
+
+Fórmula
+
+$$Me=
+\begin{cases}
+x_{\left(\frac{n+1}{2}\right)}, & \text{si } n \text{ es impar} \\[10pt]
+\dfrac{x_{\frac{n}{2}}+x_{\frac{n}{2}+1}}{2}, & \text{si } n \text{ es par}
+\end{cases}$$
+
+La mediana corresponde al valor central de un conjunto de datos ordenados. Se empleó para representar el comportamiento típico de las variables cuantitativas, siendo menos sensible a valores extremos.
+
+#### Moda
+
+La moda corresponde al valor que presenta la mayor frecuencia dentro del conjunto de datos. Esta medida permitió identificar el valor más representativo en cada una de las variables analizadas.
+
+#### Medidas de Dispersión Varianza
+
+Fórmula
+
+$$S^{2}=\frac{\sum_{i=1}^{n}(x_i-\bar{x})^{2}}{n-1}$$
+
+La varianza mide el grado de dispersión de los datos respecto a su promedio. Su cálculo permitió evaluar la variabilidad existente en las variables cuantitativas analizadas.
+
+#### Desviación estándar
+
+Fórmula
+
+$$S=\sqrt{S^{2}}$$
+
+La desviación estándar expresa la dispersión de los datos en las mismas unidades de la variable original, facilitando la interpretación de la variabilidad observada.
+
+#### Coeficiente de Variación
+
+Fórmula
+
+$$CV=\frac{S}{\bar{x}}\times100$$
+
+El coeficiente de variación expresa la variabilidad relativa de los datos en porcentaje, permitiendo comparar la dispersión entre variables con diferentes unidades de medida.
+
+Estas medidas estadísticas fueron aplicadas según la naturaleza de cada variable cuantitativa analizada. En conjunto permitieron describir el comportamiento general de los datos, evaluar su dispersión y facilitar la interpretación de los resultados obtenidos mediante tablas y gráficos estadísticos.
+
+## Análisis de Variables Cualitativas
+
+Las variables cualitativas permiten identificar y describir las características categóricas registradas en la base de datos de PonceAgroSystem. Para su análisis se emplearán tablas de frecuencia absoluta, frecuencia relativa y frecuencia acumulada porcentual, complementadas con gráficos estadísticos que faciliten la visualización e interpretación de los resultados.
+
+### Categoría de Animal
+
+Variable cualitativa nominal que clasifica a los animales según su función o etapa productiva dentro del sistema agropecuario. Los datos serán obtenidos de las tablas animales y categorias_animales.
+
+```{r}
+#| label: tbl-categoria-animal
+#| tbl-cap: "Categoría de Animal"
+
+tabla_categoria |>
+  estilo_apa() |>
+  cols_label(
+    nombre = "Categoría",
+    Freq = "Freq",
+    hi = "hi",
+    Hi = "Hi",
+    HiPorc = "Hi%"
+  )
+```
+
+La mayor proporción de registros corresponde a animales sin categoría asignada, representando el 86.7% del total. Estos registros corresponden principalmente a pollitos destinados a la comercialización, los cuales son gestionados en lotes y no requieren una clasificación individual dentro de las categorías productivas del sistema.
+
+```{r}
+#| label: fig-categoria-barra
+#| fig-cap: "Frecuencia de categorías de animales"
+
+grafico_categoria_barra
+```
+
+Entre los animales categorizados, predominan las gallinas ponedoras con el 9.8% de los registros, seguidas por las vacas adultas con el 3.3% y los toros reproductores con el 0.2%. Esto evidencia una mayor presencia de registros asociados a la producción avícola dentro de las categorías formalmente definidas.
+
+### Raza de Animal
+
+Variable cualitativa nominal que identifica la raza a la que pertenece cada animal registrado en PonceAgroSystem. Los datos serán obtenidos de la tabla animales.
+
+```{r}
+#| label: tbl-raza
+#| tbl-cap: "Raza de Animal"
+
+tabla_raza |>
+  estilo_apa() |>
+  cols_label(
+    raza = "Raza",
+    Freq = "Freq",
+    hi = "hi",
+    Hi = "Hi",
+    HiPorc = "Hi%"
+  )
+```
+
+La raza Rhode Island presenta la mayor frecuencia dentro de la base de datos, representando el 16.5% de los registros. Le siguen las razas Criolla (16.3%), Leghorn (16.2%), Lohmann Brown (14.1%) y Rhode Island Red (13.2%). En conjunto, estas cinco razas concentran el 76.3% de los animales registrados en PonceAgroSystem. Por otro lado, las razas con menor representación corresponden a Angus (1.0%) y Brahman (0.1%). Los resultados evidencian una predominancia de razas avícolas dentro de la explotación agropecuaria, lo que refleja la importancia de la producción avícola en el sistema analizado.
+
+```{r}
+#| label: fig-raza-barra
+#| fig-cap: "Frecuencia de las razas de animales registradas"
+
+grafico_raza_barra
+```
+
+El gráfico de barras muestra que la raza Rhode Island presenta la mayor frecuencia de registros, seguida por las razas Criolla, Leghorn, Lohmann Brown y Rhode Island Red. En contraste, las razas Angus y Brahman registran la menor cantidad de animales. Esta distribución evidencia una predominancia de razas avícolas dentro de la base de datos de PonceAgroSystem, asociadas principalmente a las actividades de producción de huevos y carne.
+
+### Sexo del Animal
+
+Variable cualitativa nominal que clasifica a los animales según su sexo. También considera los registros sin especificación de sexo correspondientes a pollitos destinados a la comercialización. Los datos serán obtenidos de la tabla animales.
+
+```{r}
+#| label: tbl-sexo-animal
+#| tbl-cap: "Sexo del Animal"
+
+tabla_sexo |>
+  estilo_apa() |>
+  cols_label(
+    sexo = "Sexo",
+    Freq = "Freq",
+    hi = "hi",
+    Hi = "Hi",
+    HiPorc = "Hi%"
+  )
+```
+
+La mayor proporción de registros corresponde a animales sin especificación de sexo, representando el 86.7 % del total. Estos registros corresponden principalmente a pollitos destinados a la comercialización que son gestionados por lotes. Entre los animales con sexo identificado predominan las hembras, con el 13.1 % de los registros, mientras que los machos representan únicamente el 0.2 % del total de animales registrados.
+
+```{r}
+#| label: fig-sexo-pastel
+#| fig-cap: "Distribución porcentual del sexo de los animales"
+
+grafico_sexo_pastel
+```
+
+```{r}
+#| label: fig-sexo-barra
+#| fig-cap: "Frecuencia del sexo de los animales"
+
+grafico_sexo_barra
+```
+
+Se observa una marcada predominancia de registros sin especificación de sexo, representando el 86.7% del total de animales registrados. Esta situación se debe principalmente a que los pollitos destinados a la comercialización son gestionados en lotes y no requieren la identificación individual de su sexo. Entre los animales con sexo registrado, las hembras representan el 13.1% de la población, mientras que los machos constituyen apenas el 0.2%, siendo la categoría menos frecuente dentro de la base de datos analizada.
+
+### Estado del Animal
+
+Variable cualitativa nominal que describe la condición actual de los animales registrados, tales como activo, enfermo, inactivo o muerto. Los datos serán obtenidos de la tabla **animales**.
+
+```{r}
+#| label: tbl-estado-animal
+#| tbl-cap: "Estado del Animal"
+
+tabla_estado |>
+  estilo_apa() |>
+  cols_label(
+    estado = "Estado",
+    Freq = "Freq",
+    hi = "hi",
+    Hi = "Hi",
+    HiPorc = "Hi%"
+  )
+```
+
+La mayoría de los animales registrados se encuentran en estado activo, representando aproximadamente el 69.0% de la población. Los animales inactivos constituyen el 30.7% de los registros, mientras que los estados muerto y enfermo presentan frecuencias mínimas, representando conjuntamente menos del 1% del total. Estos resultados evidencian que la mayor parte de la población animal se encuentra actualmente disponible para actividades productivas dentro de PonceAgroSystem
+
+```{r}
+#| label: fig-estado-barra
+#| fig-cap: "Frecuencia del estado de los animales"
+
+grafico_estado_barra
+```
+
+```{r}
+#| label: fig-estado-pareto
+#| fig-cap: "Diagrama de Pareto del estado de los animales"
+
+grafico_estado_pareto
+```
+
+La distribución del estado de los animales evidencia una clara predominancia de registros en condición activa, los cuales representan aproximadamente el 69.0 % del total. Los animales inactivos constituyen alrededor del 30.7 %, mientras que los estados muerto y enfermo presentan frecuencias muy reducidas, correspondientes al 0.3 % y 0.1 %, respectivamente. En conjunto, estos resultados indican que la mayor parte de los animales registrados en PonceAgroSystem se encuentra disponible para actividades productivas, reflejando un adecuado estado operativo del inventario pecuario.
+
+### Estado de Incubación
+
+Variable cualitativa nominal que representa el resultado o estado de los procesos de incubación registrados en el sistema. Los datos serán obtenidos de la tabla **incubacion**.
+
+```{r}
+#| label: tbl-incubacion
+#| tbl-cap: "Distribución de frecuencias del estado de incubación"
+
+tabla_incubacion |>
+  estilo_apa() |>
+  cols_label(
+    estado = "Estado",
+    Freq = "Freq",
+    hi = "hi",
+    Hi = "Hi",
+    HiPorc = "Hi%"
+  )
+```
+
+La gran mayoría de los procesos de incubación registrados finalizaron exitosamente, representando aproximadamente el 89.9% del total. Por otro lado, los procesos afectados por problemas sanitarios constituyen el 10.1% de los registros. Estos resultados evidencian un desempeño favorable del proceso de incubación dentro de PonceAgroSystem, con una elevada proporción de resultados satisfactorios.
+
+```{r}
+#| label: fig-incubacion-barra
+#| fig-cap: "Distribución del estado de los procesos de incubación"
+
+grafico_incubacion_barra
+```
+
+El gráfico de barras muestra que la gran mayoría de los procesos de incubación registrados finalizaron exitosamente, representando el 89.9 % del total (134 registros). En contraste, los procesos con problemas sanitarios corresponden únicamente al 10.1 % (15 registros). Estos resultados evidencian una alta proporción de procesos concluidos satisfactoriamente, lo que refleja un desempeño favorable del proceso de incubación registrado en PonceAgroSystem.
+
+```{r}
+#| label: fig-incubacion-pareto
+#| fig-cap: "Diagrama de Pareto del estado de los procesos de incubación"
+
+grafico_incubacion_pareto
+```
+
+El diagrama de Pareto evidencia que la categoría Finalizado concentra cerca del 90 % de los registros, mientras que Problemas sanitarios representa una proporción reducida del total. La rápida acumulación del porcentaje confirma que la mayor parte de los procesos de incubación corresponde a resultados satisfactorios, lo que permite identificar esta categoría como la de mayor impacto dentro de la distribución observada.
+
+## Análisis de Variables Cuantitativas Discretas
+
+Las variables cuantitativas discretas corresponden a datos numéricos obtenidos mediante conteos y registros enteros. Estas variables permiten analizar eventos y cantidades registradas en PonceAgroSystem relacionados con la gestión pecuaria de bovinos y aves. Para su estudio se elaborarán tablas de frecuencia y se calcularán medidas de tendencia central y dispersión que faciliten la interpretación del comportamiento de los datos.
+
+### Nacimientos Registrados
+
+Representa la cantidad de nacimientos registrados dentro de la explotación agropecuaria durante los distintos periodos de operación del sistema. Esta variable permite evaluar el crecimiento de la población animal y analizar la dinámica reproductiva de las especies gestionadas en PonceAgroSystem.
+
+```{r}
+#| label: tbl-nacimientos
+#| tbl-cap: "Nacimientos Registrados"
+
+tabla_nacimientos |>
+  estilo_apa() |>
+  cols_label(
+    anio = "Año",
+    Freq = "Freq",
+    hi = "hi",
+    Hi = "Hi",
+    HiPorc = "Hi%"
+  )
+```
+
+Durante el periodo analizado se registraron 190 nacimientos distribuidos entre los años 2020 y 2026. El mayor número de nacimientos se presentó en el año 2021 con 66 registros, mientras que el menor se observó en el año 2023 con 16 registros. La media aritmética indica que, en promedio, se registraron 27.14 nacimientos por año, mientras que la mediana fue de 19 nacimientos. Asimismo, la moda corresponde a 27 nacimientos, siendo el valor que se repite con mayor frecuencia. Por otro lado, el coeficiente de variación de 65.33% evidencia una alta dispersión de los datos, lo que indica una variabilidad considerable en la cantidad de nacimientos registrados entre los diferentes años analizados.
+
+```{r}
+#| label: tbl-medidas-tendencia-nacimientos
+#| tbl-cap: "Medidas de tendencia central"
+
+tabla_tendencia_nacimientos |>
+  estilo_apa()
+```
+
+```{r}
+#| label: tbl-medidas-dispersion-nacimientos
+#| tbl-cap: "Medidas de dispersión"
+
+tabla_dispersion_nacimientos |>
+  estilo_apa()
+```
+
+```{r}
+#| label: fig-nacimientos-barra
+#| fig-cap: "Nacimientos registrados por año"
+
+grafico_nacimientos_barra
+```
+
+El gráfico muestra la distribución anual de los nacimientos registrados entre los años 2020 y 2026. Se observa que el mayor número de nacimientos ocurrió en el año 2021, con 66 registros, mientras que el menor se presentó en 2023, con 16 registros. En los años 2020 y 2022 se registraron 27 nacimientos cada uno, mientras que en 2024, 2025 y 2026 se contabilizaron 18, 19 y 17 nacimientos, respectivamente. En conjunto, los resultados evidencian que la mayor actividad reproductiva se concentró en el año 2021, seguida de un descenso en los años posteriores, reflejando variaciones en la cantidad de nacimientos registrados durante el período analizado.
+
+### Muertes Registradas
+
+Corresponde al número de muertes registradas en los animales durante el periodo analizado. Su estudio permite identificar la frecuencia de pérdidas dentro de la producción pecuaria y evaluar aspectos relacionados con la sanidad y el manejo de los animales.
+
+```{r}
+#| label: tbl-muertes
+#| tbl-cap: "Muertes Registradas"
+
+tabla_muertes |>
+  estilo_apa()
+```
+
+```{r}
+#| tbl-cap: "Medidas de tendencia central"
+
+tabla_tendencia_muertes |>
+  estilo_apa()
+```
+
+```{r}
+#| tbl-cap: "Medidas de dispersión"
+
+tabla_dispersion_muertes |>
+  estilo_apa()
+```
+
+```{r}
+#| label: fig-muertes-barra
+#| fig-cap: "Muertes registradas por año"
+
+grafico_muertes_barra
+```
+
+El gráfico muestra la distribución anual de las muertes registradas entre los años 2020 y 2026. Se observa que el mayor número de muertes ocurrió en 2020, con 333 registros, seguido por 2022, con 101 registros. En los años 2021, 2023, 2024, 2025 y 2026 se registraron 70, 24, 30, 54 y 35 muertes, respectivamente. En conjunto, los resultados evidencian una elevada concentración de muertes al inicio del período analizado, seguida de una disminución considerable en los años posteriores, lo que refleja una variación importante en la frecuencia anual de muertes registradas.
+
+### Animales Registrados
+
+Representa la cantidad de animales registrados por año en la base de datos de PonceAgroSystem. Su análisis permite conocer la evolución de la población pecuaria y la distribución de los registros a lo largo del periodo estudiado.
+
+```{r}
+#| label: tbl-animales
+#| tbl-cap: "Animales Registrados"
+
+tabla_animales |>
+  estilo_apa()
+```
+
+Durante el periodo analizado se registraron 1528 animales. El mayor número de registros se presentó en 2020 (26.5%), mientras que el menor se observó en 2021 (1.18%). Los años 2025 y 2026 también muestran una participación importante dentro de la población registrada.
+
+```{r}
+#| label: tbl-tendencia-animales
+#| tbl-cap: "Medidas de Tendencia Central"
+
+tabla_tendencia_animales |>
+  estilo_apa()
+```
+
+```{r}
+#| label: tbl-dispersion-animales
+#| tbl-cap: "Medidas de Dispersión"
+
+tabla_dispersion_animales |>
+  estilo_apa()
+```
+
+```{r}
+#| label: fig-animales-barra
+#| fig-cap: "Animales registrados por año"
+
+grafico_animales_barra
+```
+
+El gráfico de barras muestra la distribución de los animales registrados por año en PonceAgroSystem. Se observa que el mayor número de registros corresponde al año 2020, con 405 animales (26.5%), seguido por los años 2025 con 326 registros (21.3%) y 2026 con 308 registros (20.2%). En contraste, el año 2021 presenta la menor cantidad de registros, con 18 animales (1.2%)S. En conjunto, los resultados evidencian una disminución inicial de los registros después de 2020 y una recuperación importante durante los años 2025 y 2026, reflejando variaciones en la incorporación de animales a la base de datos a lo largo del período analizado.
+
+### Pollitos Incubados
+
+Representa la cantidad de huevos incubados registrados en cada proceso de incubación dentro de PonceAgroSystem. Esta variable cuantitativa discreta permite evaluar la capacidad productiva del área avícola, analizar la intensidad de los procesos de incubación y determinar la variabilidad existente entre los diferentes ciclos registrados en el sistema.
+
+```{r}
+#| label: tbl-pollitos-incubados
+#| tbl-cap: "Pollitos Incubados"
+
+tabla_pollitos_incubados |>
+  estilo_apa() |>
+  cols_label(
+    Intervalo = "Intervalo",
+    Freq = "Freq",
+    Fi = "Fi",
+    hi = "hi",
+    Hi = "Hi",
+    hiPorc = "hi%",
+    HiPorc = "Hi%"
+  )
+```
+
+Se observa que la mayor concentración de registros de huevos incubados se encuentra en el intervalo de 200 a 400 huevos, con 90 procesos, lo que representa el 60.40% del total. Le sigue el intervalo de 0 a 200 huevos con 30 registros (20.13%). Los demás intervalos presentan una participación considerablemente menor, destacando los rangos de 800 a 1000 huevos con 9 registros (6.04%) y 1000 a 1200 huevos con 8 registros (5.37%), mientras que los intervalos de 400 a 600, 600 a 800 y 1200 a 1400 huevos representan porcentajes inferiores al 4% cada uno. En conjunto, los resultados evidencian que la mayor parte de los procesos de incubación se realizan con cantidades comprendidas entre 200 y 400 huevos, reflejando una capacidad operativa concentrada en este rango dentro de PonceAgroSystem.
+
+```{r}
+#| label: tbl-central-pollitos
+#| tbl-cap: "Medidas de Tendencia Central"
+
+medidas_central_pollitos |>
+  estilo_apa()
+```
+
+```{r}
+#| label: tbl-dispersion-pollitos
+#| tbl-cap: "Medidas de Dispersión"
+
+medidas_dispersion_pollitos |>
+  estilo_apa()
+```
+
+```{r}
+#| label: fig-pollitos-barra
+#| fig-cap: "Distribución de huevos incubados"
+
+grafico_pollitos_barra
+```
+
+El gráfico de barras muestra la distribución de los huevos incubados por intervalos dentro de los procesos registrados en PonceAgroSystem. Se observa que el intervalo de 200 a 400 huevos concentra la mayor frecuencia, con 90 procesos (60.4%) del total. Le siguen los intervalos de 0 a 200 huevos, con 30 procesos (20.13%), y de 800 a 1000 huevos, con 9 procesos (6.04%). Los intervalos 1000 a 1200, 600 a 800 y 1200 a 1400 huevos presentan frecuencias reducidas, mientras que el intervalo de 400 a 600 huevos registra la menor participación, con 2 procesos (1.34%). En conjunto, los resultados evidencian que la mayor parte de los procesos de incubación se desarrolla con capacidades comprendidas entre 200 y 400 huevos, reflejando una predominancia de ciclos de incubación de tamaño intermedio en el sistema analizado.
+
+## Análisis de Variables Cuantitativas Continuas
+
+Las variables cuantitativas continuas corresponden a mediciones numéricas que pueden asumir diferentes valores dentro de un intervalo determinado. Estas variables permiten analizar el comportamiento productivo y financiero registrado en PonceAgroSystem, proporcionando información relevante para evaluar el desempeño de las actividades agropecuarias.
+
+### Producción de Leche
+
+Representa la cantidad de leche producida por los bovinos registrados en el sistema durante los diferentes periodos de producción. El análisis de esta variable permite evaluar el rendimiento lechero y determinar la variabilidad existente entre los registros productivos.
+
+```{r}
+#| label: tbl-leche
+#| tbl-cap: "Producción de Leche"
+
+tabla_leche |>
+  estilo_apa() |>
+  cols_label(
+    Li = "Li",
+    Ls = "Ls",
+    xi = "xi",
+    Freq = "Freq",
+    Fi = "Fi",
+    hi = "hi",
+    Hi = "Hi",
+    hiPorc = "hi%",
+    HiPorc = "Hi%"
+  )
+```
+
+Durante el período analizado se registraron 2542 producciones de leche. La mayor frecuencia se concentra en el intervalo de 25 a 30 litros, con 628 registros (24.7%), seguido por los intervalos de 15 a 20 litros (17.1%) y 20 a 25 litros (16.7%). En conjunto, los resultados muestran que la mayor parte de la producción se ubica entre 15 y 30 litros, mientras que las producciones superiores a 50 litros presentan una frecuencia considerablemente menor. Esto evidencia una concentración de la producción de leche en niveles medios dentro del sistema analizado.
+
+```{r}
+#| label: tbl-central-leche
+#| tbl-cap: "Medidas de Tendencia Central"
+
+medidas_central_leche |>
+  estilo_apa()
+```
+
+```{r}
+#| label: tbl-dispersion-leche
+#| tbl-cap: "Medidas de Dispersión"
+
+medidas_dispersion_leche |>
+  estilo_apa()
+```
+
+### Producción de Huevos
+
+La producción de huevos se distribuye entre 4 y 11 unidades por registro. Las producciones de 7 y 10 huevos presentan la mayor frecuencia (22 registros cada una), representando el 17.74% del total, por lo que constituyen los valores más comunes de la producción registrada.
+
+```{r}
+#| label: tbl-huevos
+#| tbl-cap: "Producción de Huevos"
+
+tabla_huevos_mostrar |>
+  estilo_apa() |>
+  cols_label(
+    Li = "Li",
+    Ls = "Ls",
+    xi = "xi",
+    Freq = "Freq",
+    Fi = "Fi",
+    hi = "hi",
+    Hi = "Hi",
+    hiPorc = "hi%",
+    HiPorc = "Hi%"
+  )
+```
+
+```{r}
+#| label: tbl-central-huevos
+#| tbl-cap: "Medidas de Tendencia Central"
+
+medidas_central_huevos |>
+  estilo_apa()
+```
+
+```{r}
+#| label: tbl-dispersion-huevos
+#| tbl-cap: "Medidas de Dispersión"
+
+medidas_dispersion_huevos |>
+  estilo_apa()
+```
+
+```{r}
+#| label: fig-huevos-barra
+#| fig-cap: "Distribución de la producción de huevos"
+
+grafico_huevos_barra
+```
+
+La mayor frecuencia de producción corresponde a 7 y 10 huevos, con 22 registros cada uno. En contraste, las cantidades de 5 y 8 huevos presentan las menores frecuencias (11 registros), evidenciando que la producción se concentra principalmente entre 7 y 10 huevos por registro.
+
+### Ingresos Económicos
+
+Representa los montos económicos obtenidos a partir de las actividades productivas y comerciales registradas en el sistema, tales como venta de leche, carne, huevos, animales y otros productos agropecuarios. El análisis de esta variable permite identificar el comportamiento de los ingresos generados por la explotación.
+
+```{r}
+#| label: tbl-ingresos
+#| tbl-cap: "Ingresos Económicos"
+
+tabla_ingresos_mostrar |>
+  estilo_apa() |>
+  cols_label(
+    Li = "Li",
+    Ls = "Ls",
+    xi = "xi",
+    Freq = "Freq",
+    Fi = "Fi",
+    hi = "hi",
+    Hi = "Hi",
+    hiPorc = "hi%",
+    HiPorc = "Hi%"
+  )
+```
+
+La mayor parte de los ingresos económicos se concentra entre S/ 0 y S/ 5 000 (57.29%), seguida del intervalo de S/ 5 000 a S/ 10 000 (26.91%), evidenciando que predominan los ingresos de menor monto dentro de los registros analizados.
+
+```{r}
+#| label: tbl-central-ingresos
+#| tbl-cap: "Medidas de Tendencia Central"
+
+medidas_central_ingresos |>
+  estilo_apa()
+```
+
+```{r}
+#| label: tbl-dispersion-ingresos
+#| tbl-cap: "Medidas de Dispersión"
+
+medidas_dispersion_ingresos |>
+  estilo_apa()
+```
+
+```{r}
+#| label: fig-ingresos
+#| fig-cap: "Distribución de Ingresos Económicos"
+
+grafico_ingresos
+```
+
+El gráfico muestra que la mayor concentración de ingresos económicos se encuentra en el intervalo de S/ 0 a S/ 5 000, con 330 registros, seguido del intervalo de S/ 5 000 a S/ 10 000, con 155 registros. A partir de los S/ 10 000 la frecuencia disminuye considerablemente, indicando que los ingresos de mayor monto son menos frecuentes.
+
+### Gastos Económicos
+
+Corresponde a los desembolsos económicos registrados para el funcionamiento de las actividades agropecuarias, incluyendo alimentación, medicamentos, mantenimiento y otros costos operativos. Su estudio permite evaluar la distribución y variabilidad de los gastos registrados.
+
+```{r}
+#| label: tbl-gastos
+#| tbl-cap: "Gastos Económicos"
+
+tabla_gastos_mostrar |>
+  estilo_apa() |>
+  cols_label(
+    Li = "Li",
+    Ls = "Ls",
+    xi = "xi",
+    Freq = "Freq",
+    Fi = "Fi",
+    hi = "hi",
+    Hi = "Hi",
+    hiPorc = "hi%",
+    HiPorc = "Hi%"
+  )
+```
+
+La mayor concentración de gastos económicos se encuentra en el intervalo de S/ 0 a S/ 5 000, donde se registra la mayor frecuencia. A medida que aumentan los montos de gasto, la cantidad de registros disminuye considerablemente, indicando que los desembolsos elevados son poco frecuentes dentro del sistema.
+
+```{r}
+#| label: tbl-gastos-tendencia
+#| tbl-cap: "Medidas de Tendencia Central"
+
+tabla_tendencia_gastos |>
+  estilo_apa()
+```
+
+```{r}
+#| label: tbl-gastos-dispersion
+#| tbl-cap: "Medidas de Dispersión"
+
+tabla_dispersion_gastos |>
+  estilo_apa()
+```
+
+```{r}
+#| label: fig-gastos
+#| fig-cap: "Distribución de Gastos Económicos"
+
+grafico_gastos
+```
+
+El gráfico muestra que la mayor parte de los gastos económicos se concentra en el intervalo de S/ 0 a S/ 5 000, con 502 registros, mientras que los gastos superiores presentan frecuencias mucho menores. Esto indica que la mayoría de los desembolsos realizados por la explotación agropecuaria corresponden a montos bajos o moderados.
+
+## Discusión de Resultados
+
+El análisis estadístico descriptivo realizado sobre los datos registrados en PonceAgroSystem permitió identificar el comportamiento de las principales variables productivas y financieras almacenadas en la base de datos del sistema. A través de las tablas de frecuencia, gráficos estadísticos y medidas descriptivas fue posible resumir la información y reconocer patrones relevantes dentro de las actividades agropecuarias registradas.
+
+En las variables cualitativas se observó que algunas categorías presentaron una mayor concentración de registros que otras, evidenciando que determinadas condiciones, estados o características de los animales predominan dentro del sistema. Los diagramas de barras y los diagramas de Pareto facilitaron la identificación de las categorías con mayor frecuencia, permitiendo reconocer cuáles representan la mayor parte de los registros almacenados.
+
+Respecto a las variables cuantitativas discretas, las medidas de tendencia central y dispersión permitieron describir el comportamiento de los registros relacionados con nacimientos, muertes, cantidad de animales y procesos de incubación. Asimismo, el análisis de la variabilidad mostró diferencias entre las variables estudiadas, lo que evidencia que algunos procesos presentan una distribución más homogénea, mientras que otros registran una mayor dispersión de sus valores.
+
+En las variables cuantitativas continuas, correspondientes a la producción de leche, producción de huevos, ingresos y gastos económicos, las tablas de distribución de frecuencias y las medidas descriptivas permitieron caracterizar el comportamiento de cada variable. Los resultados obtenidos facilitaron la identificación de los intervalos con mayor concentración de datos y proporcionaron una visión general del desempeño productivo y financiero registrado en PonceAgroSystem.
+
+En conjunto, los resultados demuestran que la aplicación de técnicas de estadística descriptiva constituye una herramienta útil para organizar, resumir e interpretar la información almacenada en sistemas de gestión agropecuaria. Además de facilitar la comprensión de los datos registrados, este análisis proporciona una base objetiva para apoyar futuros procesos de evaluación, monitoreo y toma de decisiones dentro de PonceAgroSystem.
+
+# CONCLUSIONES
+
+1.  El análisis de las variables cualitativas evidenció un predominio de la actividad avícola dentro de PonceAgroSystem, observándose además que la mayoría de los animales se encuentran en estado activo y que los procesos de incubación finalizan satisfactoriamente en la mayoría de los casos.
+
+2.  Las variables cuantitativas discretas mostraron diferencias importantes entre los periodos analizados, reflejando variaciones en los nacimientos, muertes, registros de animales e incubaciones desarrolladas en la explotación agropecuaria.
+
+3.  Las variables cuantitativas continuas indicaron una producción relativamente estable de leche y huevos, mientras que los ingresos y gastos económicos presentaron una alta variabilidad debido a la diversidad de operaciones registradas.
+
+4.  Los coeficientes de variación permitieron identificar que las variables económicas presentan una mayor dispersión que las variables productivas, evidenciando diferencias significativas entre los montos registrados.
+
+5.  La aplicación de la estadística descriptiva facilitó la organización, resumen e interpretación de la información almacenada en la base de datos, permitiendo identificar tendencias y características relevantes de los procesos productivos y financieros.
+
+6.  Finalmente, los resultados obtenidos demuestran que PonceAgroSystem constituye una herramienta útil para el registro y análisis de información agropecuaria, contribuyendo a una mejor gestión y toma de decisiones dentro de la explotación.
+
+# ANEXO
+
+## Cuadro 1. Distribución de animales por categoría
+
+Archivo: tablas/categoria.R
+
+CATEGORÍA DE ANIMAL Variable cualitativa nominal
+
+``` r
+library(dplyr)
+library(ggplot2)
+
+
+ TABLA DE FRECUENCIAS
+
+
+tabla_categoria <- animales %>%
+  left_join(
+    categorias_animales,
+    by = c("id_categoria" = "id_categoria")
+  ) %>%
+  count(nombre, name = "Freq") %>%
+  arrange(desc(Freq)) %>%
+  mutate(
+    nombre = ifelse(
+      is.na(nombre),
+      "Sin categoría asignada",
+      nombre
+    ),
+    hi = round(Freq / sum(Freq), 3),
+    Hi = round(cumsum(hi), 3),
+    HiPorc = round(Hi * 100, 1)
+  )
+
+
+tabla_categoria_mostrar <- tabla_categoria
+
+tabla_categoria_mostrar$nombre <- as.character(tabla_categoria_mostrar$nombre)
+
+tabla_categoria_mostrar <- bind_rows(
+  tabla_categoria_mostrar,
+  tibble(
+    nombre = "Total",
+    Freq = sum(tabla_categoria$Freq),
+    hi = 1.000,
+    Hi = 1.000,
+    HiPorc = 100.0
+  )
+)
+
+
+ GRÁFICO DE BARRAS
+
+
+grafico_categoria_barras <-
+  
+  ggplot(
+    tabla_categoria,
+    aes(
+      x = reorder(nombre, -Freq),
+      y = Freq,
+      fill = nombre
+    )
+  ) +
+  
+  geom_col() +
+  
+  geom_text(
+    aes(label = Freq),
+    vjust = -0.3,
+    size = 4
+  ) +
+  
+  labs(
+    
+    title = "Frecuencia de Categorías de Animales",
+    
+    x = "Categoría",
+    
+    y = "Frecuencia"
+    
+  ) +
+  
+  theme_minimal() +
+  
+  theme(
+    
+    legend.position = "none",
+    
+    axis.text.x = element_text(
+      angle = 30,
+      hjust = 1
+    )
+    
+  )
+
+
+ GRÁFICO CIRCULAR
+
+
+grafico_categoria_pastel <-
+  
+  ggplot(
+    tabla_categoria,
+    aes(
+      x = "",
+      y = Freq,
+      fill = nombre
+    )
+  ) +
+  
+  geom_col(
+    width = 1,
+    color = "white"
+  ) +
+  
+  coord_polar("y") +
+  
+  theme_void() +
+  
+  geom_text(
+    
+    aes(
+      
+      label = paste0(round(hi * 100,1), "%")
+      
+    ),
+    
+    position = position_stack(vjust = 0.5),
+    
+    color = "white"
+    
+  ) +
+  
+  labs(
+    
+    title = "Distribución de Categorías de Animales"
+    
+  )
+
+
+
+Archivo: graficos/categoria_barra.R
+
+grafico_categoria_barra <-
+  
+  grafico_barras_cualitativa(
+    datos = tabla_categoria,
+    variable = nombre,
+    frecuencia = Freq,
+    porcentaje = hi,
+    eje_x = "",
+    eje_y = "Frecuencia"
+  )
+```
+
+## Cuadro 2. Distribución de animales por raza
+
+Archivo: tablas/raza.R
+
+``` r
+library(gt)
+library(dplyr)
+
+
+ TABLA DE RAZAS
+
+
+tabla_raza <-
+  animales %>%
+  count(raza, name = "Freq") %>%
+  arrange(desc(Freq)) %>%
+  mutate(
+    hi = Freq / sum(Freq),
+    Hi = cumsum(hi),
+    HiPorc = Hi * 100
+  ) %>%
+  mutate(
+    hi = round(hi, 3),
+    Hi = round(Hi, 3),
+    HiPorc = round(HiPorc, 1)
+  )
+
+
+ FILA TOTAL
+
+
+tabla_raza <-
+  bind_rows(
+    tabla_raza,
+    tibble(
+      raza = "Total",
+      Freq = sum(tabla_raza$Freq),
+      hi = 1.000,
+      Hi = 1.000,
+      HiPorc = 100.0
+    )
+  )
+
+
+Archivo: graficos/raza_barra.R
+
+library(ggplot2)
+
+grafico_raza_barra <-
+  
+  grafico_barras_cualitativa(
+    datos = tabla_raza %>%
+      filter(raza != "Total"),
+    variable = raza,
+    frecuencia = Freq,
+    porcentaje = hi,
+    eje_x = "",
+    eje_y = "Frecuencia"
+  )
+
+
+
+```
+
+## Cuadro 3. Distribución de animales por sexo
+
+Archivo: tablas/sexo.R
+
+Sexo del Animal
+
+``` r
+tabla_sexo <- animales %>%
+  mutate(
+    sexo = ifelse(is.na(sexo) | sexo == "", "No especificado", sexo)
+  ) %>%
+  count(sexo, name = "Freq") %>%
+  arrange(desc(Freq)) %>%
+  mutate(
+    hi = round(Freq / sum(Freq), 3),
+    Hi = round(cumsum(hi), 3),
+    HiPorc = round(Hi * 100, 1)
+  )
+
+tabla_sexo <- bind_rows(
+  tabla_sexo,
+  tibble(
+    sexo = "Total",
+    Freq = sum(tabla_sexo$Freq),
+    hi = 1,
+    Hi = 1,
+    HiPorc = 100
+  )
+)
+
+
+Archivo: graficos/sexo_barra.R
+
+library(ggplot2)
+library(dplyr)
+
+grafico_sexo_barra <-
+  
+  grafico_barras_cualitativa(
+    datos = tabla_sexo %>%
+      filter(sexo != "Total"),
+    variable = sexo,
+    frecuencia = Freq,
+    porcentaje = hi,
+    eje_x = "",
+    eje_y = "Frecuencia"
+  )+
+  scale_fill_manual(
+    values = c(
+      "No especificado" = "#9E9E9E",
+      "Hembra" = "#F06292",
+      "Macho" = "#42A5F5"
+    )
+  )
+  
+  
+
+```
+
+## Cuadro 4. Estado de los animales
+
+Archivo: tablas/estado.R
+
+``` r
+ Estado del Animal
+
+tabla_estado <- animales %>%
+  count(estado, name = "Freq") %>%
+  arrange(desc(Freq)) %>%
+  mutate(
+    hi = round(Freq / sum(Freq), 3),
+    Hi = round(cumsum(hi), 3),
+    HiPorc = round(Hi * 100, 1)
+  )
+
+tabla_estado <- bind_rows(
+  tabla_estado,
+  tibble(
+    estado = "Total",
+    Freq = sum(tabla_estado$Freq),
+    hi = 1,
+    Hi = 1,
+    HiPorc = 100
+  )
+)
+
+
+
+Archivo: graficos/estado_barra.R
+
+library(ggplot2)
+library(dplyr)
+
+grafico_estado_barra <-
+  
+  grafico_barras_cualitativa(
+    
+    datos = tabla_estado %>%
+      filter(estado != "Total"),
+    
+    variable = estado,
+    
+    frecuencia = Freq,
+    
+    porcentaje = hi,
+    
+    eje_x = "",
+    
+    eje_y = "Frecuencia"
+    
+  ) +
+  
+  scale_fill_manual(
+    
+    values = c(
+      
+      "Activo"   = "#43A047",   # Verde
+      "Inactivo" = "#FB8C00",   # Naranja
+      "Muerto"   = "#E53935",   # Rojo
+      "enfermo"  = "#FDD835"    # Amarillo
+      
+    )
+    
+  )
+```
+
+## Cuadro 5. Incubación
+
+Archivo: tablas/incubacion.R
+
+Estado de Incubación
+
+``` r
+tabla_incubacion <- incubacion %>%
+  count(estado, name = "Freq") %>%
+  arrange(desc(Freq)) %>%
+  mutate(
+    hi = round(Freq / sum(Freq), 3),
+    Hi = round(cumsum(hi), 3),
+    HiPorc = round(Hi * 100, 1)
+  )
+
+tabla_incubacion <- bind_rows(
+  tabla_incubacion,
+  tibble(
+    estado = "Total",
+    Freq = sum(tabla_incubacion$Freq),
+    hi = 1,
+    Hi = 1,
+    HiPorc = 100
+  )
+)
+
+ Pollitos Incubados
+
+library(dplyr)
+
+ Número de clases (Sturges)
+k <- round(1 + 3.322 * log10(nrow(incubacion)))
+
+ Histograma sin graficar
+hist_incubacion <- hist(
+  incubacion$huevos_incubados,
+  breaks = k,
+  plot = FALSE
+)
+
+tabla_pollitos_incubados <- tibble(
+  Intervalo = paste0(
+    head(hist_incubacion$breaks, -1),
+    " - ",
+    tail(hist_incubacion$breaks, -1)
+  ),
+  Freq = hist_incubacion$counts
+) |>
+  mutate(
+    Fi = cumsum(Freq),
+    hi = round(Freq / sum(Freq), 3),
+    Hi = round(Fi / sum(Freq), 3),
+    hiPorc = round((Freq / sum(Freq)) * 100, 2),
+    HiPorc = round((Fi / sum(Freq)) * 100, 2)
+  )
+
+tabla_pollitos_incubados <- bind_rows(
+  tabla_pollitos_incubados,
+  tibble(
+    Intervalo = "Total",
+    Freq = sum(tabla_pollitos_incubados$Freq),
+    Fi = max(tabla_pollitos_incubados$Fi),
+    hi = 1.000,
+    Hi = 1.000,
+    hiPorc = 100.00,
+    HiPorc = 100.00
+  )
+)
+
+Archivo: graficos/incubacion_barra.R
+
+library(ggplot2)
+library(dplyr)
+
+grafico_incubacion_barra <-
+  
+  grafico_barras_cualitativa(
+    
+    datos = tabla_incubacion %>%
+      filter(estado != "Total"),
+    
+    variable = estado,
+    
+    frecuencia = Freq,
+    
+    porcentaje = hi,
+    
+    eje_x = "",
+    
+    eje_y = "Frecuencia"
+    
+  ) +
+  
+  scale_fill_manual(
+    
+    values = c(
+      
+      "Finalizado" = "#F8766D",
+      
+      "Problemas sanitarios" = "#00BFC4"
+      
+    )
+    
+  )
+
+grafico_incubacion_barra
+```
+
+## Cuadro 6. Nacimientos registrados
+
+Archivo: tablas/nacimientos.R
+
+``` r
+library(dplyr)
+
+tabla_nacimientos <-
+  nacimientos %>%
+  mutate(anio = format(fecha_nacimiento, "%Y")) %>%
+  count(anio, name = "Freq") %>%
+  mutate(
+    hi = round(Freq / sum(Freq), 3),
+    Hi = cumsum(Freq),
+    HiPorc = round((Hi / sum(Freq)) * 100, 1)
+  )
+
+tabla_nacimientos <-
+  bind_rows(
+    tabla_nacimientos,
+    tibble(
+      anio = "Total",
+      Freq = sum(tabla_nacimientos$Freq),
+      hi = 1.000,
+      Hi = sum(tabla_nacimientos$Freq),
+      HiPorc = 100.0
+    )
+  )
+
+Archivo: graficos/nacimientos_barra.R
+
+library(ggplot2)
+
+grafico_nacimientos_barra <-
+  ggplot(
+    tabla_nacimientos |> dplyr::filter(anio != "Total"),
+    aes(
+      x = anio,
+      y = Freq,
+      fill = anio
+    )
+  ) +
+  geom_col(color = "black") +
+  geom_text(
+    aes(label = Freq),
+    vjust = -0.3,
+    size = 4
+  ) +
+  labs(
+    title = "Nacimientos Registrados por Año",
+    x = "Año",
+    y = "Cantidad de nacimientos"
+  ) +
+  theme_minimal() +
+  theme(
+    legend.position = "none",
+    plot.title = element_text(
+      hjust = 0.5,
+      face = "bold"
+    )
+  )
+```
+
+## Cuadro 7. Muertes registradas
+
+Archivo: tablas/muertes.R
+
+``` r
+library(dplyr)
+
+tabla_muertes <-
+  muertes %>%
+  mutate(anio = format(fecha_muerte, "%Y")) %>%
+  count(anio, name = "Freq") %>%
+  mutate(
+    Fi = cumsum(Freq),
+    hi = round(Freq / sum(Freq), 3),
+    Hi = round(Fi / sum(Freq), 3),
+    hiPorc = round((Freq / sum(Freq)) * 100, 1),
+    HiPorc = round((Fi / sum(Freq)) * 100, 1)
+  )
+
+tabla_muertes <-
+  bind_rows(
+    tabla_muertes,
+    tibble(
+      anio = "Total",
+      Freq = sum(tabla_muertes$Freq),
+      Fi = NA,
+      hi = 1.000,
+      Hi = NA,
+      hiPorc = 100.0,
+      HiPorc = NA
+    )
+  )
+
+Archivo: graficos/muertes_barra.R
+
+library(ggplot2)
+library(dplyr)
+
+grafico_muertes_barra <-
+  ggplot(
+    tabla_muertes %>% filter(anio != "Total"),
+    aes(
+      x = anio,
+      y = Freq
+    )
+  ) +
+  geom_col(
+    fill = "#5DA5E3",
+    color = "black"
+  ) +
+  geom_text(
+    aes(label = Freq),
+    vjust = -0.3,
+    size = 4
+  ) +
+  labs(
+    title = "Muertes Registradas por Año",
+    x = "Año",
+    y = "Frecuencia"
+  ) +
+  theme_minimal() +
+  theme(
+    plot.title = element_text(
+      hjust = 0.5,
+      face = "bold"
+    )
+  )
+```
+
+## Cuadro 8. Total de animales
+
+Archivo: tablas/animales.R
+
+``` r
+library(dplyr)
+
+tabla_animales <-
+  animales %>%
+  mutate(anio = format(fecha_ingreso, "%Y")) %>%
+  count(anio, name = "Freq") %>%
+  mutate(
+    Fi = cumsum(Freq),
+    hi = round(Freq / sum(Freq), 3),
+    Hi = round(Fi / sum(Freq), 3),
+    hiPorc = round((Freq / sum(Freq)) * 100, 2),
+    HiPorc = round((Fi / sum(Freq)) * 100, 2)
+  )
+
+tabla_animales <-
+  bind_rows(
+    tabla_animales,
+    tibble(
+      anio = "Total",
+      Freq = sum(tabla_animales$Freq),
+      Fi = NA,
+      hi = 1.000,
+      Hi = NA,
+      hiPorc = 100.00,
+      HiPorc = NA
+    )
+  )
+
+
+ MEDIDAS DE TENDENCIA CENTRAL
+
+
+datos_animales <- tabla_animales$Freq[tabla_animales$anio != "Total"]
+
+media_animales <- mean(datos_animales)
+mediana_animales <- median(datos_animales)
+
+moda_animales <- {
+  ux <- unique(datos_animales)
+  ux[which.max(tabulate(match(datos_animales, ux)))]
+}
+
+if(max(table(datos_animales)) == 1){
+  moda_animales <- "No presenta"
+}
+
+media_geometrica_animales <-
+  exp(mean(log(datos_animales)))
+
+media_armonica_animales <-
+  length(datos_animales) /
+  sum(1/datos_animales)
+
+tabla_tendencia_animales <-
+  tibble(
+    Medida = c(
+      "Media aritmética (X̄)",
+      "Mediana (Me)",
+      "Moda (Mo)",
+      "Media geométrica (Xg)",
+      "Media armónica (Mh)"
+    ),
+    Valor = c(
+      round(media_animales,2),
+      round(mediana_animales,2),
+      as.character(moda_animales),
+      round(media_geometrica_animales,2),
+      round(media_armonica_animales,2)
+    )
+  )
+
+
+
+ MEDIDAS DE DISPERSIÓN
+
+
+varianza_animales <-
+  var(datos_animales)
+
+desviacion_animales <-
+  sd(datos_animales)
+
+cv_animales <-
+  (desviacion_animales/media_animales)*100
+
+tabla_dispersion_animales <-
+  tibble(
+    Medida = c(
+      "Varianza muestral (S²)",
+      "Desviación estándar (S)",
+      "Coeficiente de variación (%CV)"
+    ),
+    Valor = c(
+      round(varianza_animales,2),
+      round(desviacion_animales,2),
+      paste0(round(cv_animales,2),"%")
+    )
+  )
+
+Archivo: graficos/animales_barra.R
+
+library(ggplot2)
+
+grafico_animales_barra <-
+  ggplot(
+    tabla_animales |> filter(anio != "Total"),
+    aes(
+      x = anio,
+      y = Freq,
+      fill = anio
+    )
+  ) +
+  geom_col(color = "black") +
+  geom_text(
+    aes(
+      label = paste0(
+  Freq,
+  " (",
+  round(hiPorc,1),
+  "%)"
+)
+    ),
+    vjust = -0.3,
+    size = 4
+  ) +
+  labs(
+    title = "Animales Registrados por Año",
+    x = "Año",
+    y = "Frecuencia"
+  ) +
+  theme_minimal() +
+  theme(
+    legend.position = "none"
+  )
+```
+
+## Cuadro 9. Pollitos incubados
+
+Archivo: tablas/pollitos_incubados.R
+
+``` r
+library(dplyr)
+library(tibble)
+
+
+ Medidas de tendencia central
+
+
+moda <- names(sort(table(incubacion$huevos_incubados), decreasing = TRUE))[1]
+
+medidas_central_pollitos <- tibble(
+  Medida = c(
+    "Media aritmética (X̄)",
+    "Mediana (Me)",
+    "Moda (Mo)",
+    "Media geométrica (Xg)",
+    "Media armónica (Mh)"
+  ),
+  Valor = c(
+    sprintf("%.2f", mean(incubacion$huevos_incubados)),
+    sprintf("%.2f", median(incubacion$huevos_incubados)),
+    moda,
+    sprintf("%.2f", exp(mean(log(incubacion$huevos_incubados)))),
+    sprintf("%.2f",
+            length(incubacion$huevos_incubados) /
+              sum(1/incubacion$huevos_incubados))
+  )
+)
+
+
+ Medidas de dispersión
+
+
+medidas_dispersion_pollitos <- tibble(
+  Medida = c(
+    "Varianza muestral (S²)",
+    "Desviación estándar (S)",
+    "Coeficiente de variación (%CV)"
+  ),
+  Valor = c(
+    sprintf("%.2f", var(incubacion$huevos_incubados)),
+    sprintf("%.2f", sd(incubacion$huevos_incubados)),
+    paste0(
+      sprintf("%.2f",
+              sd(incubacion$huevos_incubados) /
+                mean(incubacion$huevos_incubados) * 100),
+      "%"
+    )
+  )
+)
+
+Archivo: tablas/pollitos_incubados_grafico.R
+
+library(ggplot2)
+library(dplyr)
+
+grafico_pollitos_barra <-
+  ggplot(
+    tabla_pollitos_incubados |> filter(Intervalo != "Total"),
+    aes(x = Intervalo,
+        y = Freq,
+        fill = Intervalo)
+  ) +
+  geom_col(color = "black", width = 0.8) +
+  geom_text(
+    aes(label = paste(Freq, paste0("(", hiPorc, "%)"), sep = "\n")),
+    vjust = -0.3,
+    size = 4
+  ) +
+  labs(
+    title = "Distribución de Huevos Incubados",
+    x = "Intervalo",
+    y = "Frecuencia"
+  ) +
+  theme_minimal() +
+  theme(
+    legend.position = "none",
+    plot.title = element_text(face = "bold", hjust = 0.5)
+  )
+```
+
+## Cuadro 10. Producción de leche
+
+Archivo: tablas/leche.R
+
+``` r
+library(dplyr)
+
+ Producción de leche
+leche <- produccion %>%
+  filter(
+    id_tipo_produccion == 1,
+    !is.na(cantidad)
+  )
+
+ Número de clases (Regla de Sturges)
+k <- round(
+  1 + 3.322 * log10(nrow(leche))
+)
+
+ Histograma sin graficar
+hist_leche <- hist(
+  leche$cantidad,
+  breaks = k,
+  plot = FALSE
+)
+
+ Tabla de frecuencias agrupada
+tabla_leche <- data.frame(
+  Li = head(hist_leche$breaks, -1),
+  Ls = tail(hist_leche$breaks, -1),
+  xi = hist_leche$mids,
+  Freq = hist_leche$counts
+)
+
+tabla_leche$Fi <- cumsum(tabla_leche$Freq)
+
+tabla_leche$hi <- round(
+  tabla_leche$Freq /
+    sum(tabla_leche$Freq),
+  5
+)
+
+tabla_leche$Hi <- round(
+  cumsum(tabla_leche$hi),
+  5
+)
+
+tabla_leche$hiPorc <- round(
+  tabla_leche$hi * 100,
+  3
+)
+
+tabla_leche$HiPorc <- round(
+  tabla_leche$Hi * 100,
+  3
+)
+
+ Fila Total
+tabla_leche <- rbind(
+  tabla_leche,
+  data.frame(
+    Li = NA,
+    Ls = NA,
+    xi = NA,
+    Freq = sum(tabla_leche$Freq),
+    Fi = sum(tabla_leche$Freq),
+    hi = 1,
+    Hi = 1,
+    hiPorc = 100,
+    HiPorc = 100
+  )
+)
+
+ Mostrar "Total" en la primera columna
+ 
+tabla_leche$Li <- as.character(tabla_leche$Li)
+tabla_leche$Li[nrow(tabla_leche)] <- "Total"
+
+
+library(dplyr)
+
+datos_leche <- produccion %>%
+  filter(
+    id_tipo_produccion == 1,
+    !is.na(cantidad)
+  )
+
+medidas_central_leche <- tibble(
+  Medida = c(
+    "Media aritmética (X̄)",
+    "Mediana (Me)",
+    "Moda (Mo)",
+    "Media geométrica (Xg)",
+    "Media armónica (Mh)"
+  ),
+  Valor = c(
+    round(mean(datos_leche$cantidad), 2),
+    round(median(datos_leche$cantidad), 2),
+    names(sort(table(datos_leche$cantidad), decreasing = TRUE))[1],
+    round(exp(mean(log(datos_leche$cantidad))), 2),
+    round(length(datos_leche$cantidad) /
+            sum(1 / datos_leche$cantidad), 2)
+  )
+)
+
+medidas_dispersion_leche <- tibble(
+  Medida = c(
+    "Varianza muestral (S²)",
+    "Desviación estándar (S)",
+    "Coeficiente de variación (%CV)"
+  ),
+  Valor = c(
+    round(var(datos_leche$cantidad), 2),
+    round(sd(datos_leche$cantidad), 2),
+    paste0(
+      round(
+        sd(datos_leche$cantidad) /
+          mean(datos_leche$cantidad) * 100,
+        2
+      ),
+      "%"
+    )
+  )
+)
+```
+
+## Cuadro 11. Producción de huevos
+
+Archivo: tablas/huevos.R
+
+``` r
+library(dplyr)
+
+datos_huevos <- produccion %>%
+  filter(
+    id_tipo_produccion == 3,
+    !is.na(cantidad),
+    cantidad >= 4,
+    cantidad <= 11
+  )
+
+tabla_huevos <- datos_huevos %>%
+  count(cantidad, name = "Freq") %>%
+  rename(Li = cantidad) %>%
+  mutate(
+    Ls = Li + 1,
+    xi = (Li + Ls) / 2,
+    Fi = cumsum(Freq),
+    hi = round(Freq / sum(Freq), 3),
+    Hi = round(Fi / sum(Freq), 3),
+    hiPorc = round(Freq / sum(Freq) * 100, 2),
+    HiPorc = round(Fi / sum(Freq) * 100, 2)
+  )
+
+ Copia para mostrar en el informe
+tabla_huevos_mostrar <- tabla_huevos
+
+tabla_huevos_mostrar$Li <- as.character(tabla_huevos_mostrar$Li)
+tabla_huevos_mostrar$Ls <- as.character(tabla_huevos_mostrar$Ls)
+tabla_huevos_mostrar$xi <- as.character(tabla_huevos_mostrar$xi)
+
+ Agregar fila Total
+tabla_huevos_mostrar <- bind_rows(
+  tabla_huevos_mostrar,
+  tibble(
+    Li = "Total",
+    Ls = "-",
+    xi = "-",
+    Freq = sum(tabla_huevos$Freq),
+    Fi = max(tabla_huevos$Fi),
+    hi = 1.000,
+    Hi = 1.000,
+    hiPorc = 100.00,
+    HiPorc = 100.00
+  )
+)
+
+ Ordenar las columnas
+tabla_huevos_mostrar <- tabla_huevos_mostrar %>%
+  select(
+    Li,
+    Ls,
+    xi,
+    Freq,
+    Fi,
+    hi,
+    Hi,
+    hiPorc,
+    HiPorc
+  )
+
+library(dplyr)
+
+medidas_central_huevos <- tibble(
+  Medida = c(
+    "Media aritmética (X̄)",
+    "Mediana (Me)",
+    "Moda (Mo)",
+    "Media geométrica (Xg)",
+    "Media armónica (Mh)"
+  ),
+  Valor = c(
+    round(mean(datos_huevos$cantidad), 2),
+    round(median(datos_huevos$cantidad), 2),
+    names(sort(table(datos_huevos$cantidad), decreasing = TRUE))[1],
+    round(exp(mean(log(datos_huevos$cantidad))), 2),
+    round(length(datos_huevos$cantidad) /
+            sum(1 / datos_huevos$cantidad), 2)
+  )
+)
+
+medidas_dispersion_huevos <- tibble(
+  Medida = c(
+    "Varianza muestral (S²)",
+    "Desviación estándar (S)",
+    "Coeficiente de variación (%CV)"
+  ),
+  Valor = c(
+    round(var(datos_huevos$cantidad), 2),
+    round(sd(datos_huevos$cantidad), 2),
+    paste0(
+      round(
+        sd(datos_huevos$cantidad) /
+          mean(datos_huevos$cantidad) * 100,
+        2
+      ),
+      "%"
+    )
+  )
+)
+
+library(ggplot2)
+
+grafico_huevos_barra <-
+  datos_huevos %>%
+  count(cantidad) %>%
+  ggplot(aes(x = factor(cantidad), y = n, fill = factor(cantidad))) +
+  geom_col(color = "black", width = 0.75) +
+  geom_text(
+    aes(label = n),
+    vjust = -0.3,
+    size = 4
+  ) +
+  labs(
+    title = "Distribución de la Producción de Huevos",
+    x = "Cantidad de huevos",
+    y = "Frecuencia"
+  ) +
+  scale_fill_brewer(palette = "YlOrBr") +
+  theme_minimal() +
+  theme(
+    legend.position = "none",
+    plot.title = element_text(
+      hjust = 0.5,
+      face = "bold",
+      size = 14
+    ),
+    axis.title = element_text(face = "bold"),
+    axis.text = element_text(size = 11)
+  )
+```
+
+## Cuadro 12. Gastos registrados
+
+Archivo: tablas/gastos.R
+
+``` r
+library(dplyr)
+
+ Datos
+datos_gastos <- gastos %>%
+  filter(!is.na(monto))
+
+ Intervalos de 5000 en 5000
+ 
+breaks <- seq(0, 35000, by = 5000)
+
+ Histograma sin graficar
+ 
+h <- hist(
+  datos_gastos$monto,
+  breaks = breaks,
+  right = FALSE,
+  plot = FALSE
+)
+
+
+Tabla de frecuencias
+
+tabla_gastos <- tibble(
+  Li = head(breaks, -1),
+  Ls = tail(breaks, -1),
+  xi = (head(breaks, -1) + tail(breaks, -1))/2,
+  Freq = h$counts
+) %>%
+  mutate(
+    Fi = cumsum(Freq),
+    hi = round(Freq/sum(Freq), 2),
+    Hi = round(cumsum(Freq/sum(Freq)), 2),
+    hiPorc = round(Freq/sum(Freq)*100, 2),
+    HiPorc = round(cumsum(Freq/sum(Freq))*100, 2)
+  )
+
+ Copia para mostrar en el informe
+ 
+tabla_gastos_mostrar <- tabla_gastos
+
+tabla_gastos_mostrar$Li <- as.character(tabla_gastos_mostrar$Li)
+tabla_gastos_mostrar$Ls <- as.character(tabla_gastos_mostrar$Ls)
+tabla_gastos_mostrar$xi <- as.character(tabla_gastos_mostrar$xi)
+
+tabla_gastos_mostrar <- bind_rows(
+  tabla_gastos_mostrar,
+  tibble(
+    Li = "Total",
+    Ls = "-",
+    xi = "-",
+    Freq = sum(tabla_gastos$Freq),
+    Fi = max(tabla_gastos$Fi),
+    hi = 1,
+    Hi = 1,
+    hiPorc = 100,
+    HiPorc = 100
+  )
+)
+
+
+ MEDIDAS DE TENDENCIA CENTRAL
+
+
+media_gastos <- mean(datos_gastos$monto)
+
+mediana_gastos <- median(datos_gastos$monto)
+
+moda_gastos <- as.numeric(
+  names(sort(table(datos_gastos$monto),
+             decreasing = TRUE)[1])
+)
+
+media_geometrica_gastos <-
+  exp(mean(log(datos_gastos$monto)))
+
+media_armonica_gastos <-
+  1 / mean(1 / datos_gastos$monto)
+
+tabla_tendencia_gastos <- tibble(
+  Medida = c(
+    "Media aritmética (X̄)",
+    "Mediana (Me)",
+    "Moda (Mo)",
+    "Media geométrica (Xg)",
+    "Media armónica (Mh)"
+  ),
+  Valor = round(c(
+    media_gastos,
+    mediana_gastos,
+    moda_gastos,
+    media_geometrica_gastos,
+    media_armonica_gastos
+  ), 2)
+)
+
+
+ MEDIDAS DE DISPERSIÓN
+
+
+varianza_gastos <- var(datos_gastos$monto)
+
+desviacion_gastos <- sd(datos_gastos$monto)
+
+cv_gastos <-
+  (desviacion_gastos / media_gastos) * 100
+
+tabla_dispersion_gastos <- tibble(
+  Medida = c(
+    "Varianza muestral (S²)",
+    "Desviación estándar (S)",
+    "Coeficiente de variación (%CV)"
+  ),
+  Valor = c(
+    format(round(varianza_gastos,2),
+           big.mark = ","),
+    round(desviacion_gastos,2),
+    paste0(round(cv_gastos,2),"%")
+  )
+)
+
+library(ggplot2)
+
+grafico_gastos <- ggplot(
+  tabla_gastos,
+  aes(
+    x = factor(
+      paste(Li, "-", Ls),
+      levels = paste(tabla_gastos$Li, "-", tabla_gastos$Ls)
+    ),
+    y = Freq,
+    fill = Freq
+  )
+) +
+  geom_col(
+    color = "black",
+    width = 0.8
+  ) +
+  geom_text(
+    aes(label = Freq),
+    vjust = -0.3,
+    size = 4
+  ) +
+  scale_fill_gradient(
+    low = "#FFE082",
+    high = "#E65100"
+  ) +
+  labs(
+    title = "Distribución de Gastos Económicos",
+    x = "Intervalos de gastos (S/.)",
+    y = "Frecuencia"
+  ) +
+  theme_minimal(base_size = 13) +
+  theme(
+    legend.position = "none",
+    plot.title = element_text(
+      face = "bold",
+      hjust = 0.5
+    ),
+    axis.text.x = element_text(
+      angle = 45,
+      hjust = 1
+    )
+  )
+```
+
+## Cuadro 13. Ingresos registrados
+
+Archivo: tablas/ingresos.R
+
+``` r
+library(dplyr)
+
+ Intervalos fijos de 5000 en 5000
+ 
+cortes <- seq(0, 65000, by = 5000)
+
+hist_ingresos <- hist(
+  ingresos$monto,
+  breaks = cortes,
+  right = FALSE,
+  plot = FALSE
+)
+
+tabla_ingresos <- tibble(
+  Li = head(hist_ingresos$breaks, -1),
+  Ls = tail(hist_ingresos$breaks, -1),
+  xi = (Li + Ls) / 2,
+  Freq = hist_ingresos$counts
+) %>%
+  mutate(
+    Fi = cumsum(Freq),
+    hi = round(Freq / sum(Freq), 2),
+    Hi = round(cumsum(Freq / sum(Freq)), 2),
+    hiPorc = round(Freq / sum(Freq) * 100, 2),
+    HiPorc = round(cumsum(Freq / sum(Freq)) * 100, 2)
+  )
+
+ Copia para mostrar en el informe
+ 
+tabla_ingresos_mostrar <- tabla_ingresos
+
+tabla_ingresos_mostrar$Li <- as.character(tabla_ingresos_mostrar$Li)
+tabla_ingresos_mostrar$Ls <- as.character(tabla_ingresos_mostrar$Ls)
+tabla_ingresos_mostrar$xi <- as.character(tabla_ingresos_mostrar$xi)
+
+tabla_ingresos_mostrar <- bind_rows(
+  tabla_ingresos_mostrar,
+  tibble(
+    Li = "Total",
+    Ls = "-",
+    xi = "-",
+    Freq = sum(tabla_ingresos$Freq),
+    Fi = max(tabla_ingresos$Fi),
+    hi = 1.00,
+    Hi = 1.00,
+    hiPorc = 100.00,
+    HiPorc = 100.00
+  )
+)
+
+
+library(dplyr)
+
+medidas_central_ingresos <- tibble(
+  Medida = c(
+    "Media aritmética (X̄)",
+    "Mediana (Me)",
+    "Moda (Mo)",
+    "Media geométrica (Xg)",
+    "Media armónica (Mh)"
+  ),
+  Valor = c(
+    round(mean(ingresos$monto), 2),
+    round(median(ingresos$monto), 2),
+    names(sort(table(ingresos$monto), decreasing = TRUE))[1],
+    round(exp(mean(log(ingresos$monto))), 2),
+    round(length(ingresos$monto) /
+            sum(1 / ingresos$monto), 2)
+  )
+)
+
+medidas_dispersion_ingresos <- tibble(
+  Medida = c(
+    "Varianza muestral (S²)",
+    "Desviación estándar (S)",
+    "Coeficiente de variación (%CV)"
+  ),
+  Valor = c(
+    round(var(ingresos$monto), 2),
+    round(sd(ingresos$monto), 2),
+    paste0(
+      round(
+        sd(ingresos$monto) /
+          mean(ingresos$monto) * 100,
+        2
+      ),
+      "%"
+    )
+  )
+)
+
+
+library(ggplot2)
+
+grafico_ingresos <- ggplot(
+  tabla_ingresos,
+  aes(
+    x = factor(
+      paste(Li, "-", Ls),
+      levels = paste(tabla_ingresos$Li, "-", tabla_ingresos$Ls)
+    ),
+    y = Freq,
+    fill = Freq
+  )
+) +
+  geom_col(color = "black", width = 0.8) +
+  geom_text(
+    aes(label = Freq),
+    vjust = -0.3,
+    size = 4
+  ) +
+  scale_fill_gradient(
+    low = "#5DADE2",
+    high = "#1B4F72"
+  ) +
+  labs(
+    title = "Distribución de Ingresos Económicos",
+    x = "Intervalos de ingresos (S/.)",
+    y = "Frecuencia"
+  ) +
+  theme_minimal(base_size = 13) +
+  theme(
+    legend.position = "none",
+    plot.title = element_text(face = "bold", hjust = 0.5),
+    axis.text.x = element_text(
+      angle = 45,
+      hjust = 1
+    )
+  )
+```

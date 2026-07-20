@@ -1,0 +1,64 @@
+id,id_usuario,tipo_reporte,nombre_archivo,formato,tamano,estado,fecha_exportacion,registros
+1,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-28 23:08:53.449857+00,100
+2,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 09:23:02.933468+00,100
+3,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,1.2 MB,generado,2026-05-29 09:39:42.041693+00,100
+4,1,charts-images,gráficos_como_imágenes.pdf,pdf,1.2 MB,generado,2026-05-29 09:40:11.14252+00,100
+5,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 10:07:04.132602+00,100
+6,1,charts-images,gráficos_como_imágenes.pdf,pdf,2.5 MB,generado,2026-05-29 10:07:11.411799+00,100
+7,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 10:07:15.504492+00,100
+8,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 10:09:09.590129+00,100
+9,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 10:09:17.707293+00,100
+10,1,charts-images,gráficos_como_imágenes.pdf,pdf,2.5 MB,generado,2026-05-29 10:09:20.294739+00,100
+11,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 10:10:13.185274+00,100
+12,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 10:17:25.174574+00,100
+13,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 10:17:30.442441+00,100
+14,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 10:21:02.609239+00,100
+15,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 10:21:05.397103+00,100
+16,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 10:22:58.063224+00,100
+17,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 10:25:51.58537+00,100
+18,1,charts-images,gráficos_como_imágenes.pdf,pdf,2.5 MB,generado,2026-05-29 10:25:54.674404+00,100
+19,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 10:26:00.383808+00,100
+20,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 10:26:06.52566+00,100
+21,1,charts-images,gráficos_como_imágenes.pdf,pdf,2.5 MB,generado,2026-05-29 10:26:37.076228+00,100
+22,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 10:33:18.769586+00,100
+23,1,charts-images,gráficos_como_imágenes.pdf,pdf,2.5 MB,generado,2026-05-29 10:33:21.845379+00,100
+24,1,charts-images,gráficos_como_imágenes.pdf,pdf,2.5 MB,generado,2026-05-29 10:33:23.92587+00,100
+25,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 10:49:26.060894+00,100
+26,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,1.5 MB,generado,2026-05-29 11:02:04.29305+00,100
+27,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 11:04:49.183369+00,100
+28,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 11:06:20.424738+00,100
+29,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 11:08:28.871835+00,100
+30,,pdf-complete,dashboard_completo_pdf.pdf,pdf,,generado,2026-05-29 11:12:58.188452+00,0
+31,,pdf-complete,dashboard_completo_pdf.pdf,pdf,,generado,2026-05-29 11:13:23.281903+00,0
+32,,charts-images,gráficos_como_imágenes.pdf,pdf,,generado,2026-05-29 11:16:11.253126+00,0
+33,,pdf-complete,dashboard_completo_pdf.pdf,pdf,,generado,2026-05-29 11:18:35.363676+00,0
+34,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 11:24:05.248785+00,100
+35,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 11:24:44.574721+00,100
+36,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 11:28:00.465015+00,100
+37,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 11:29:00.919004+00,100
+38,1,charts-images,gráficos_como_imágenes.pdf,pdf,2.5 MB,generado,2026-05-29 11:29:04.428105+00,100
+39,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 11:33:09.863971+00,100
+40,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 11:33:17.38098+00,100
+41,1,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 11:33:32.030229+00,100
+42,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 11:41:13.061229+00,1
+43,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-05-29 11:52:28.876496+00,1
+44,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-06-01 01:39:10.487162+00,1
+45,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.5 MB,generado,2026-06-01 01:43:50.803136+00,1
+46,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 03:22:01.243153+00,1
+47,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 04:45:54.143567+00,1
+48,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 05:03:06.641926+00,1
+49,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 05:03:13.684699+00,1
+50,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 05:22:43.749659+00,1
+51,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 05:24:07.020222+00,1
+52,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 05:24:21.373111+00,1
+53,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 05:25:19.632168+00,1
+54,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 05:31:40.629052+00,1
+55,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 05:41:34.745607+00,1
+56,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 05:53:43.857928+00,1
+57,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 06:01:27.536989+00,1
+58,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 06:14:19.864514+00,1
+59,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 06:17:58.847474+00,1
+60,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 06:19:55.88655+00,1
+61,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 06:23:11.345147+00,1
+62,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 06:30:40.830719+00,1
+63,,pdf-complete,dashboard_completo_pdf.pdf,pdf,2.0 MB,generado,2026-06-01 06:33:34.387435+00,1

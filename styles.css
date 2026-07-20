@@ -1,0 +1,210 @@
+/* ===========================
+   CONFIGURACIÓN GENERAL
+=========================== */
+
+body{
+    font-family: "Times New Roman", serif;
+    background: white;
+}
+
+/* Ocultar portada del índice */
+
+
+/* ===========================
+   PORTADA
+=========================== */
+
+.cover-page{
+
+    width:210mm;
+    min-height:297mm;
+
+    margin:auto;
+
+    padding-top:35mm;
+    padding-left:25mm;
+    padding-right:25mm;
+    padding-bottom:25mm;
+
+    box-sizing:border-box;
+
+    text-align:center;
+
+}
+
+/* ===========================
+   ENCABEZADO
+=========================== */
+
+.university{
+
+    font-size:18pt;
+
+    font-weight:bold;
+
+    line-height:1.25;
+
+    margin-bottom:10px;
+
+}
+
+.faculty{
+
+    font-size:15pt;
+
+    font-weight:bold;
+
+    line-height:1.25;
+
+    margin-bottom:10px;
+
+}
+
+.school{
+
+    font-size:12pt;
+
+    font-weight:bold;
+
+    line-height:1.45;
+
+    margin-bottom:45px;
+
+}
+
+/* ===========================
+   LOGOS
+=========================== */
+
+.logos{
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    margin-bottom:55px;
+
+}
+
+.logos img{
+
+    width:150px;
+
+}
+
+/* ===========================
+   TÍTULO
+=========================== */
+
+.report-title{
+
+    font-size:16pt;
+
+    line-height:1.9;
+
+    text-transform:uppercase;
+
+    margin-bottom:70px;
+
+}
+
+/* ===========================
+   TABLA
+=========================== */
+
+.info{
+
+    width:70%;
+
+    margin:auto;
+
+    border-collapse:collapse;
+
+}
+
+.info td{
+
+    padding:10px;
+
+    font-size:13pt;
+
+}
+
+.label{
+
+    width:40%;
+
+    font-weight:bold;
+
+    text-align:left;
+
+}
+
+.separator{
+
+    width:5%;
+
+    text-align:center;
+
+}
+
+.value{
+
+    text-align:left;
+
+}
+
+/* ===========================
+   PIE
+=========================== */
+
+.footer{
+
+    margin-top:140px;
+
+    font-size:12pt;
+
+}
+
+
+/* ===========================
+   ÍNDICE LATERAL FIJO
+=========================== */
+
+#TOC{
+    display: block;
+    position: sticky;
+    top: 20px;
+    width: 280px;
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
+
+    padding: 20px;
+    background: #fafafa;
+    border: 1px solid #d9d9d9;
+    border-radius: 10px;
+
+    font-size: 16px;
+    line-height: 1.8;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+
+#TOC h2,
+#TOC .toc-title{
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+#TOC a{
+    text-decoration: none;
+    color: #222;
+}
+
+#TOC a:hover{
+    color: #0d6efd;
+    text-decoration: underline;
+}
