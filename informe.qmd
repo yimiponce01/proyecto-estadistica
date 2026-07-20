@@ -1,6 +1,6 @@
 ---
-title: ""
-author: ""
+title: "Análisis Estadístico - PonceAgroSystem"
+author: "Yimi Kevin Ponce Rojas"
 lang: es
 
 execute:
